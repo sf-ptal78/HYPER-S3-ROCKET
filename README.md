@@ -76,7 +76,7 @@ Every industry below has the same underlying need: a battery-powered node that r
 
 | Industry | Typical need | Features that apply |
 | :--- | :--- | :--- |
-| **Aerospace and rocketry** | Flight and launch logging under high G and vibration | 10-DoF IMU, magnetometer and barometer; MicroSD holder that stays seated; RTC timestamps; 2 A rail for payloads |
+| **Aerospace and rocketry** | Flight and launch logging under high G and vibration | 10-DoF IMU, magnetometer and barometer; MicroSD holder that stays seated; RTC timestamps; rail rated up to 2 A for payloads |
 | **Wearables and prototyping** | Safe, small, long-life battery devices during prototyping and evaluation | Discharge lockout and shelf-safe UVLO state (calculated 5.62 µA); independent hardware protection; low-power standby |
 | **Automotive and EV** | Auxiliary pack monitoring, shock and vibration recording | Battery voltage and current analytics; dual NTC thermal monitoring; timestamped IMU logs |
 | **Consumer electronics** | Compact, USB-C rechargeable products | 20 × 33.5 mm footprint; power-path charging; TVS and reverse-polarity protection; keyed JST connector |
@@ -252,7 +252,7 @@ GPIO 39–42 and GPIO 47 are exposed as bottom-layer pads for additional GPIO on
 
 | Pin | Rating / notes |
 | :--- | :--- |
-| `VOUT` (pin 12) | 3.3 V, up to 2 A, same on every variant |
+| `VOUT` (pin 12) | 3.3 V, up to 2 A (1.5 A in boost mode), same on every variant |
 | `VIN` (pin 10) | 5 V nominal (most efficient and thermally friendly); 18.5 V capable at low current; 23 V tolerant |
 | `B+` (pin 9) | Live on MODULE only; up to 3 A; eFuse limited to 4.6 V |
 | `GND` (pin 11) | Unbroken ground planes on layers 2 and 5 provide return paths and EMI shielding |
@@ -261,7 +261,7 @@ GPIO 39–42 and GPIO 47 are exposed as bottom-layer pads for additional GPIO on
 
 ### Thermal inputs (NTC)
 
-Two 2.0 mm through-hole ports for thin-film, flexible beta 3450 NTCs (not supplied): **10k** for charge regulation and **100k** for charge and discharge limit/lockout.
+Two 2.0 mm through-hole ports for thin-film, flexible beta 3435 NTCs (not supplied): **10k** for charge regulation and **100k** for charge and discharge limit/lockout.
 
 LOGGER, DATA and CHARGE also carry onboard 0402 chip NTCs: 10k (beta 3450) for the BQ25188 and 100k (beta 3950) for the comparator. The MODULE has none; fit your own.
 
@@ -349,7 +349,7 @@ void checkDevice(const char* name, uint8_t addr) {
 | :--- | :--- |
 | [`Firmware/Examples`](Firmware/Examples) | Example firmware and sketches |
 | [`my-crowd-supply-project`](my-crowd-supply-project) | Crowd Supply campaign material, including the [Hardware Architecture & Specifications](my-crowd-supply-project/HYPER-S3-ROCKET-Hardware-Architecture-Specifications.md) |
-| [`manufacturing`](manufacturing) | Footprint for the **MODULE** (castellated SMT) edition, so you can surface-mount it on your own baseboard like any other SoC module |
+| [`manufacturing`](manufacturing) | 3D-printable enclosure files (box, lid and buttons) |
 | [`fault-finding`](fault-finding) | Troubleshooting and fault-finding guides |
 | [`support`](support) | Support resources |
 | [`licensing`](licensing) | Licensing details |

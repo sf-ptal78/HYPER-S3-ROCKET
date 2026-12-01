@@ -20,9 +20,12 @@
   Every mode key also refreshes the graph so it rescales to the new
   sensor; press the same key again for a manual refresh.
 
-  Works with either IMU fitted at 0x6B:
-    LSM6DS3TR-C (WHO_AM_I 0x6A) - current prototype
-    LSM6DSV32X  (WHO_AM_I 0x70) - next prototype
+  Works with any of these IMUs fitted at 0x6B:
+    LSM6DSV80X  (WHO_AM_I 0x73) - LOGGER
+    LSM6DSV32X  (WHO_AM_I 0x70) - earlier prototype
+    LSM6DS3TR-C (WHO_AM_I 0x6A) - earlier prototype
+  The accelerometer is plotted at +-16 g. On the LSM6DSV80X this is the
+  low-g channel; its +-80 g high-g channel is not read by this script.
   The MMC5603NJ magnetometer sits behind the IMU. It starts in
   pass-through mode (the ESP32 reads it directly); press p to have
   the IMU's sensor hub read it instead, and p again to switch back.
@@ -55,8 +58,8 @@ PLOT_INTERVAL_MS = 50       # 20 lines per second
 # Arduino one, so a smaller number is enough.
 FLUSH_LINES = 200
 
-ACC_SCALE  = 0.000488       # g per LSB at +-16 g (both IMUs)
-GYRO_SCALE = 0.070          # dps per LSB at +-2000 dps (both IMUs)
+ACC_SCALE  = 0.000488       # g per LSB at +-16 g (all IMUs)
+GYRO_SCALE = 0.070          # dps per LSB at +-2000 dps (all IMUs)
 BARO_KP = 7864320.0         # 8x pressure oversampling
 BARO_KT = 524288.0          # 1x temperature oversampling
 
@@ -64,7 +67,9 @@ MAG_FAIL_LIMIT   = 5        # 5 failed reads (0.25 s) = locked
 MAG_FROZEN_LIMIT = 40       # 40 identical readings (2 s) = frozen
 LOCK_MSG_INTERVAL_MS = 5000
 
-IMU_NONE, IMU_DS3TRC, IMU_DSV32X = 0, 1, 2
+IMU_NONE, IMU_DS3TRC, IMU_DSV32X, IMU_DSV80X = 0, 1, 2, 3
+# The LSM6DSV80X and LSM6DSV32X share these register addresses
+IMU_DSV = (IMU_DSV32X, IMU_DSV80X)
 
 
 class State:
@@ -144,11 +149,12 @@ def init_imu():
         write_reg(IMU_ADDR, 0x1A, 0x00)                     # MASTER_CONFIG: hub off
         time.sleep_ms(5)
         write_reg(IMU_ADDR, 0x1A, 0x04)                     # MASTER_CONFIG: pass-through on
-    elif who == 0x70:
-        s.imu_type = IMU_DSV32X
+    elif who in (0x73, 0x70):
+        s.imu_type = IMU_DSV80X if who == 0x73 else IMU_DSV32X
         write_reg(IMU_ADDR, 0x12, 0x01); time.sleep_ms(50)  # CTRL3: software reset
         write_reg(IMU_ADDR, 0x12, 0x44)                     # BDU + auto-increment
-        write_reg(IMU_ADDR, 0x17, 0x02)                     # CTRL8: +-16 g
+        # CTRL8: +-16 g (the range code differs between the two parts)
+        write_reg(IMU_ADDR, 0x17, 0x03 if s.imu_type == IMU_DSV80X else 0x02)
         write_reg(IMU_ADDR, 0x15, 0x04)                     # CTRL6: +-2000 dps
         write_reg(IMU_ADDR, 0x10, 0x06)                     # CTRL1: accel 120 Hz, high performance
         write_reg(IMU_ADDR, 0x11, 0x06)                     # CTRL2: gyro 120 Hz, high performance
@@ -251,7 +257,7 @@ def set_pass_through():
         time.sleep_ms(20)                 # let any hub transaction finish
         write_reg(IMU_ADDR, 0x19, 0x00)   # CTRL10_C: embedded functions off
         write_reg(IMU_ADDR, 0x1A, 0x04)   # MASTER_CONFIG: pass-through on
-    elif s.imu_type == IMU_DSV32X:
+    elif s.imu_type in IMU_DSV:
         write_reg(IMU_ADDR, 0x01, 0x40)   # sensor hub bank
         write_reg(IMU_ADDR, 0x14, 0x00)   # MASTER_CONFIG: master off
         time.sleep_ms(20)
@@ -272,7 +278,7 @@ def set_hub():
         write_reg(IMU_ADDR, 0x01, 0x00)   # main bank
         write_reg(IMU_ADDR, 0x19, 0x3C)   # CTRL10_C: embedded functions on
         write_reg(IMU_ADDR, 0x1A, 0x09)   # MASTER_CONFIG: master on + internal pull-ups
-    elif s.imu_type == IMU_DSV32X:
+    elif s.imu_type in IMU_DSV:
         write_reg(IMU_ADDR, 0x03, read_reg(IMU_ADDR, 0x03) | 0x40)   # IF_CFG: hub pull-ups on
         write_reg(IMU_ADDR, 0x01, 0x40)   # sensor hub bank
         write_reg(IMU_ADDR, 0x14, 0x00)   # MASTER_CONFIG: pass-through off
@@ -329,7 +335,7 @@ def read_mag_raw():
         return read_regs(MAG_ADDR, 0x00, 6)
     if s.imu_type == IMU_DS3TRC:
         return read_regs(IMU_ADDR, 0x2E, 6)           # SENSORHUB1..6_REG
-    # LSM6DSV32X: SENSOR_HUB_1..6 live in the sensor hub bank
+    # LSM6DSV80X / 32X: SENSOR_HUB_1..6 live in the sensor hub bank
     write_reg(IMU_ADDR, 0x01, 0x40)
     b = read_regs(IMU_ADDR, 0x02, 6)
     write_reg(IMU_ADDR, 0x01, 0x00)
@@ -455,7 +461,8 @@ def print_help():
     print("Keys: a accel, g gyro, m mag, h height, b pressure, t temp, "
           "p mag path, l LEDs, z zero, x text, ? help")
     print("Mag mode: " + ("SENSOR HUB" if s.hub_mode else "PASS-THROUGH"))
-    imu = {IMU_DS3TRC: "LSM6DS3TR-C", IMU_DSV32X: "LSM6DSV32X"}.get(s.imu_type, "not found")
+    imu = {IMU_DS3TRC: "LSM6DS3TR-C", IMU_DSV32X: "LSM6DSV32X",
+           IMU_DSV80X: "LSM6DSV80X"}.get(s.imu_type, "not found")
     mag = "LOCKED UP" if s.mag_locked else ("OK" if s.mag_ok else "not found")
     print("IMU: %s  Mag: %s  Baro: %s" % (imu, mag, "OK" if s.baro_ok else "not found"))
 

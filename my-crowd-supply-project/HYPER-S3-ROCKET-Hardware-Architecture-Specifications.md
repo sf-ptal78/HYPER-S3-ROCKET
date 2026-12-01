@@ -12,16 +12,11 @@
 
 ---
 
-The **HYPER S3 ROCKET** is a compact powerhouse: a feature-rich ESP32-S3 telemetry platform with a fail-safe, dual-channel battery management system built in. Available as a castellated SMD module or a breadboard-ready through-hole board, it brings together USB-C and solar charging, peak-power supplementation from the battery, a 2 A buck-boost regulator, a precision onboard real-time clock, and an optional 10-DoF motion sensor array with high-speed MicroSD logging.
+The **HYPER S3 ROCKET** is a compact powerhouse: a feature-rich ESP32-S3 telemetry platform with a fail-safe, dual-channel battery management system built in. Available as a castellated SMD module or a breadboard-capable through-hole board (pin headers not supplied), it brings together USB-C and solar charging, peak-power supplementation from the battery, a buck-boost regulator rated up to 2 A, a precision onboard real-time clock, and an optional 10-DoF motion sensor array with high-speed MicroSD logging.
 
 **Battery safety you don't have to engineer yourself.** Two independent layers of protection guard every charge and discharge cycle against thermal stress, overcurrent, overvoltage and undervoltage. Comprehensive battery diagnostics give your firmware what it needs for fuel-gauge estimation: VIN and Battery attached and detached detection, voltage and current sensing, and fault-generated interrupts. Whether you're building an ultra-low-power node or a high-performance system, the diagnostics are designed to be accessible in both active and low-power operation, so you can monitor the battery even while the main cores sleep.
 
-**Skip the patchwork of breakout boards.** Loose connections and unprotected cells are where prototypes fail. The HYPER S3 ROCKET puts charging, protection, regulation, timekeeping and sensing on one board. It began in rocketry and high-G flight logging, and this intelligent BMS node now serves medical, automotive, energy, telecom, marine and rail development just as well, and, of course, rocket science (and aerospace).
-
-<!-- TODO: replace placeholder image with the final hero shot -->
-![HYPER S3 ROCKET hero shot](https://placeholders.dev)
-
-*Figure 1: The HYPER S3 ROCKET Full Telemetry variant, showing castellated SMT edges and dense component placement.*
+**Skip the patchwork of breakout boards.** Loose connections and unprotected cells are where prototypes fail. The HYPER S3 ROCKET puts charging, protection, regulation, timekeeping and sensing on one board. It began in rocketry and high-G flight logging, and this intelligent BMS node now serves wearable, automotive, energy, telecom, marine and rail development just as well, and, of course, rocket science (and aerospace).
 
 ---
 
@@ -29,16 +24,16 @@ The **HYPER S3 ROCKET** is a compact powerhouse: a feature-rich ESP32-S3 telemet
 
 | | |
 | --- | --- |
-| **Built for** | Safe, timestamped, battery-powered telemetry and data logging across aerospace, medical, automotive, energy, telecom, marine, rail and industrial projects |
+| **Built for** | Safe, timestamped, battery-powered telemetry and data logging across aerospace, wearable, automotive, energy, telecom, marine, rail and industrial projects |
 | **Form factor** | 20 mm × 33.5 mm castellated SMT module, 6-layer PCB |
-| **Processor** | Espressif ESP32-S3-MINI-1-N4R2, dual-core Xtensa LX7 @ 240 MHz |
-| **Memory** | 4 MB flash, 2 MB PSRAM |
-| **Power train** | TI TPS631000 buck-boost, 3.3 V output, up to 2 A continuous |
+| **Processor** | Espressif ESP32-S3-MINI-1-N8, dual-core Xtensa LX7 @ 240 MHz |
+| **Memory** | 8 MB flash, no PSRAM |
+| **Power train** | TI TPS631000 buck-boost, 3.3 V output, 2 A continuous in buck mode, 1.5 A in boost mode |
 | **Charger** | TI BQ25188 power-path charger, USB-C and 5 V solar input, I²C configurable |
 | **Battery** | Single-cell (1S) Li-Ion, Li-Poly or LiFePO4 |
 | **Battery protection** | TI eFuse + TI supervisor + TI comparator, independent of firmware |
 | **Timekeeping** | SiTime SiT1532 nano-power MEMS oscillator for RTC |
-| **GPIO** | 21 external (16 through-hole, 5 SMD); 14 multi-role GPIOs (GPIO 1-14) on the RTC domain |
+| **GPIO** | 16 external on every version: GPIO 1-14 (multi-role, on the RTC domain) plus UART Tx/Rx (GPIO 43/44). Internal pads: 5 on DATA and LOGGER, 15 on CHARGE and MODULE |
 | **Castellated pins** | 20 (16 GPIO, `B+`, `VIN`, `GND`, `VOUT`) |
 | **I²C** | Two independent buses: internal sensors and external expansion |
 | **Storage** | 4-bit MicroSD (DATA and LOGGER variants) |
@@ -84,8 +79,8 @@ Every industry below has the same underlying need: a battery-powered node that r
 
 | Industry | Typical need | Features that apply |
 | --- | --- | --- |
-| **Aerospace and rocketry** | Flight and launch logging under high G and vibration | 10-DoF IMU, magnetometer and barometer; 4-bit SD holder that stays seated; RTC timestamps; 2 A rail for payloads |
-| **Medical and wearables** | Safe, small, long-life battery devices during prototyping and evaluation | Discharge lockout and shelf-safe 5.62 µA UVLO state; independent hardware protection; low-power standby; battery telemetry |
+| **Aerospace and rocketry** | Flight and launch logging under high G and vibration | 10-DoF IMU, magnetometer and barometer; 4-bit SD holder that stays seated; RTC timestamps; rail rated up to 2 A for payloads |
+| **Wearables and prototyping** | Safe, small, long-life battery devices during prototyping and evaluation | Discharge lockout and shelf-safe UVLO state (calculated 5.62 µA); independent hardware protection; low-power standby; battery telemetry |
 | **Automotive and EV** | Auxiliary pack monitoring, shock and vibration recording | Battery voltage and current analytics; dual NTC thermal monitoring (charge and discharge); timestamped IMU logs |
 | **Consumer electronics** | Compact, USB-C rechargeable products | 20 × 33.5 mm footprint; power-path charging; TVS and reverse-polarity protection; keyed JST battery connector |
 | **Energy storage and solar** | Solar-powered monitoring and battery health tracking | 5 V solar harvesting (VINDPM/IINDPM); chemistry-configurable charger (Li-Ion, Li-Poly, LiFePO4); voltage and current telemetry; deep-sleep wake |
@@ -99,13 +94,13 @@ Every industry below has the same underlying need: a battery-powered node that r
 
 ## Compute and Timing
 
-The **ESP32-S3-MINI-1-N4R2** is a pre-certified module on a 6-layer PCB, which gives a fast track to EMC testing.
+The **ESP32-S3-MINI-1-N8** is a pre-certified module on a 6-layer PCB, which gives a fast track to EMC testing.
 
 - **Cores:** dual-core Xtensa LX7 at 240 MHz.
 - **Ultra-low-power domain:** the RTC domain can run on either the ULP RISC-V coprocessor or the ULP finite state machine, so the board can sample sensors and wake on events while the main cores sleep.
-- **Memory:** 4 MB flash and 2 MB PSRAM.
+- **Memory:** 8 MB flash, no PSRAM.
 - **Timekeeping:** a SiTime SiT1532 nano-power MEMS oscillator drives the RTC for precise timestamps, even with no network connection.
-- **Pin budget:** 21 GPIOs are exposed externally (16 through-hole, 5 SMD). The remaining pins are allocated internally to the sensors and SD storage, so every pin has a defined job.
+- **Pin budget:** 16 GPIOs are exposed on the edge pins of every version. Internal SMD pads add 5 more on DATA and LOGGER, and 15 on CHARGE and MODULE.
 
 ---
 
@@ -135,17 +130,12 @@ Power and safety are handled by two independent layers: the **BQ25188** charger 
 - **Supplement mode:** adds battery current to the system rail when the input alone can't keep up.
 - **Solar input:** accepts a nominal 5 V panel (recommended) and harvests the maximum available power using VINDPM and IINDPM.
 - **I²C configurable:** charge voltage can be set for Li-Ion, Li-Poly or LiFePO4 cells.
-- **Charge protection:** overcurrent and overvoltage handling (reduces or stops charging), plus charge-temperature regulation through an NTC input. NTC thermistors are not supplied; choose one to suit your cell.
+- **Charge protection:** overcurrent and overvoltage handling (reduces or stops charging), plus charge-temperature regulation through an NTC input. LOGGER, DATA and CHARGE carry onboard chip thermistors; on the MODULE you fit your own (see [Thermal Profiling](#thermal-profiling-ntc-inputs)).
 - A battery is optional. The board runs from USB or solar alone.
 
 ### The "Double Safety Vault"
 
 Most development boards use a basic linear charger with no automated discharge defense. The HYPER S3 ROCKET adds a second, hard-wired layer.
-
-<!-- TODO: replace placeholder image with the final protection-topology diagram -->
-![Double Safety Vault flow diagram](https://placeholders.dev)
-
-*Figure 2: Protection topology operating independently of the MCU firmware layer.*
 
 **Co-equal dual defense.** Charging safety and software-adjustable cutoffs live in the BQ25188. In parallel, a discrete **TI TPS259461A eFuse** acts as a non-negotiable hardware cutoff. If a firmware crash or bad register write misconfigures the charger, the eFuse still isolates the battery on a short circuit or overcurrent event.
 
@@ -168,7 +158,7 @@ Many charger ICs cover charging only and ignore the discharge stage. Here, batte
 
 ### Micropower shelf safety
 
-When the eFuse UVLO trips at **2.63 V**, the protection circuit itself draws a typical **5.62 µA** (TI): 4.4 µA of internal parasitic leakage plus 1.22 µA through the input resistor divider. An exhausted cell therefore isn't drained further during extended storage.
+At the **2.63 V** UVLO trip point, the protection circuit itself is calculated to draw **5.62 µA**: 4.4 µA of internal parasitic leakage plus 1.22 µA through the input resistor divider. This has not yet been measured on a board. The low draw is intended to stop an exhausted cell being drained further during extended storage.
 
 **Recovery:** applying USB (Vusb) or a nominal 5 V solar panel powers the BQ25188, which governs the SYS rail, releases the eFuse and lets charging begin.
 
@@ -176,7 +166,7 @@ When the eFuse UVLO trips at **2.63 V**, the protection circuit itself draws a t
 
 - **ESD / TVS:** every incoming USB voltage and data line, incoming `VIN` and outgoing `VOUT` has TVS protection against positive and negative transients. Static discharge from plugging in a USB cable or touching an exposed pin can destroy a chip or cause latent failures.
 - **Reverse polarity (power inputs):** two onboard power Schottky diodes handle reverse polarity and the `VIN` / `Vusb` dual-input stage. They cost a small amount of input voltage, which is a worthwhile trade for protecting the regulator, MCU and charger.
-- **Reverse polarity (battery):** a battery needs two-way current flow for charging and discharging, so a simple diode isn't suitable. The **CHARGE**, **DATA** and **LOGGER** variants rely on the keyed, locking notch of the JST PH-style connector, so always confirm polarity before connecting. The **MODULE** series has no connector notch on its `B+` pad, so it has a dedicated P-channel and N-channel MOSFET reverse polarity stage built in for the external battery.
+- **Reverse polarity (battery):** a battery needs two-way current flow for charging and discharging, so a simple diode isn't suitable. Every version uses a P-channel and N-channel MOSFET reverse polarity stage on the battery input: the JST PH-style connector on **CHARGE**, **DATA** and **LOGGER**, and the `B+` pin on **MODULE**. Always confirm polarity before connecting.
 - **B+ pin by variant:** on the **CHARGE**, **DATA** and **LOGGER** series the external `B+` pin is disabled for safety and the battery connects through the JST connector. The **MODULE** series has no JST connector, so `B+` is live for an external battery, protected by the onboard PMOS and NMOS reverse polarity stage.
 - **One battery only:** disabling `B+` on the JST variants makes it impossible to connect two batteries at once, which would defeat the safety design. The protection circuitry isn't intended to be modified.
 
@@ -211,7 +201,7 @@ Most boards put internal and external sensors on one I²C bus, which risks addre
 
 | Bus | Pins | Purpose |
 | --- | --- | --- |
-| **Internal sensor bus** | GPIO 17 (SDA), GPIO 18 (SCL) | Onboard 10-DoF sensor array and internal subsystems, with onboard pull-ups |
+| **Internal sensor bus** | GPIO 17 (SCL), GPIO 18 (SDA) | Onboard 10-DoF sensor array and internal subsystems, with onboard pull-ups |
 | **External expansion bus** | GPIO 1 (SDA), GPIO 2 (SCL) | Third-party sensors, with its own dedicated pull-ups. Pins match the ESP32-S3 ULP hardware I²C, so the ULP can read expansion sensors while the main cores sleep |
 
 ### Status LEDs
@@ -224,7 +214,7 @@ Four user-addressable LEDs (three on the front, one on the back) for hardware ve
 
 **Internal memory (all variants)**
 
-- **4 MB flash** and **2 MB PSRAM** on the ESP32-S3-MINI-1-N4R2 module.
+- **8 MB flash**, no PSRAM, on the ESP32-S3-MINI-1-N8 module.
 
 **MicroSD logging (DATA and LOGGER variants)**
 
@@ -239,7 +229,7 @@ Four user-addressable LEDs (three on the front, one on the back) for hardware ve
 
 | Sensor | Part | Function |
 | --- | --- | --- |
-| IMU | STMicroelectronics LSM6DSV32X | 6-DoF accelerometer and gyroscope |
+| IMU | STMicroelectronics LSM6DSV80X | 6-DoF accelerometer (up to ±80 g) and gyroscope |
 | Magnetometer | Memsic MMC5603NJ | 3-DoF |
 | Barometer | Goertek SPL07-003 / SPL07-006 | Pressure plus temperature |
 
@@ -251,19 +241,18 @@ Together these form a 10-DoF array on the internal I²C bus.
 
 | Side | Series | Components |
 | --- | --- | --- |
-| **Top** | MODULE, CHARGE, DATA, LOGGER | ESP32-S3-MINI-1-N4R2, TI BQ25188, TI TPS631000, SiTime SiT1532, TI TLV809EA26DPWR, TI TLV4021R1YKAR, Diodes DMC31D5UDA-7B |
+| **Top** | MODULE, CHARGE, DATA, LOGGER | ESP32-S3-MINI-1-N8, TI BQ25188, TI TPS631000, SiTime SiT1532, TI TLV809EA26DPWR, TI TLV4021R1YKAR, Diodes DMC31D5UDA-7B |
 | **Bottom** | CHARGE, DATA, LOGGER | JST PH battery connector |
 | **Bottom** | DATA, LOGGER | MicroSD card push-push holder |
-| **Bottom** | LOGGER only | LSM6DSV32X, MMC5603NJ, SPL07-003/006 |
+| **Bottom** | LOGGER only | LSM6DSV80X, MMC5603NJ, SPL07-003/006 |
 
 ---
 
 ## Pinout and Bus Mapping
 
-<!-- TODO: replace placeholder image with the final graphical pinout -->
-![HYPER S3 ROCKET graphical pinout](https://placeholders.dev)
+![HYPER S3 ROCKET functional pinout](getting-started/images/Hyper_S3_Rocket_Functional_Pinout_Diagram_2.png)
 
-*Figure 3: Colour-coded functional pin map.*
+*Figure 1: Functional pinout.*
 
 ### Castellated Pin Map
 
@@ -306,8 +295,8 @@ Of the 16 exposed GPIOs, GPIO 1-14 sit on the RTC domain and give up to 12 touch
 | --- | --- | --- | --- |
 | **External I²C SDA** | GPIO 1 | External bus, onboard pull-up, ULP hardware I²C compatible | For expansion sensors; no address clashes with onboard parts (pin 1) |
 | **External I²C SCL** | GPIO 2 | External bus, onboard pull-up, ULP hardware I²C compatible | As above (pin 2) |
-| **Internal I²C SDA** | GPIO 17 | Isolated internal bus, pull-up | Hardwired to the onboard sensors |
-| **Internal I²C SCL** | GPIO 18 | Isolated internal bus, pull-up | As above |
+| **Internal I²C SCL** | GPIO 17 | Isolated internal bus, pull-up | Hardwired to the onboard sensors |
+| **Internal I²C SDA** | GPIO 18 | Isolated internal bus, pull-up | As above |
 | **Internal D-** | GPIO 19 | Isolated internal USB | Hardwired to the ESP32-S3 internal USB & JTAG (length matched) 90 Ohm Impedance |
 | **Internal D+** | GPIO 20 | Isolated internal USB | As above |
 
@@ -324,7 +313,8 @@ Of the 16 exposed GPIOs, GPIO 1-14 sit on the RTC domain and give up to 12 touch
 
 | Group | Pins | Hardware feature | Notes |
 | --- | --- | --- | --- |
-| **Not Exposed** | GPIO 22 to 32 | Not exposed or Unavailable | Module Flash and PSRAM consumed GPIO Unavailable for use |
+| **Not Exposed** | GPIO 27 to 32 | Unavailable | Consumed by the module's flash (GPIO 22 to 25 do not exist on the ESP32-S3) |
+| **SMD PAD** | GPIO 26 | Internal pad on CHARGE and MODULE | Free with the N8 module (SPICS1; not an RTC or ADC pin). Not available on DATA and LOGGER |
 | **MicroSD, 4-bit SDMMC** | GPIO 33 to 38 | Isolated internal bus, pull-ups on all but 36 | Hardwired to Micro SD/MMC Push/Pull Holder (DATA & LOGGER) |
 | **SMD PADs** | GPIO 39 to 42 | Exposed pads for additional GPIO | Internal Pads. May restrict Push/Pull Holder mechanism if not careful. Can be used as JTAG with eFuse burning (permanent) |
 | **SMD PAD** | GPIO 47 | Exposed pad for additional GPIO | Internal Pad. May restrict Push/Pull Holder mechanism if not careful. |
@@ -334,7 +324,7 @@ Of the 16 exposed GPIOs, GPIO 1-14 sit on the RTC domain and give up to 12 touch
 <!-- TODO: confirm the B+ MOSFET ratings against the SSM6J771G and DMN31D5UFZ datasheets, and decide whether to publish absolute maximum or recommended operating voltages -->
 | Group | Pin | Hardware feature | Notes |
 | --- | --- | --- | --- |
-| **Regulated Voltage Output** | Internal rail / `VOUT` (pin 12) | 2 A Max Buck-Boost | Same on every variant |
+| **Regulated Voltage Output** | Internal rail / `VOUT` (pin 12) | Buck-boost: 2 A max in buck mode, 1.5 A in boost mode | Same on every variant |
 | **Regulated Voltage Input** | Internal rail / `VIN` (pin 10) | 18.5 V max, 5 V Nominal | tolerant to 23 V but 5 V is the most efficient and thermally non-restrictive option |
 | **Battery External Input** | Internal rail / `B+` (pin 9) | Connected for MODULE series only | eFuse limited to 4.6 V for different battery chemistries. The reverse polarity stage (PMOS SSM6J771G, NMOS DMN31D5UFZ-7B in X2-DFN0606-3) sets the voltage tolerance on this pin: the drain-source ratings (PMOS 20 V, NMOS 30 V) limit normal polarity, and the gate-source ratings (±12 V on both parts) set the reverse polarity maximum. **Onboard PMOS + NMOS reverse polarity protection absolute maximum is +20 V and -12 V**, substantially beyond 1s batteries voltages. |
 | **Regulated Ground** | Internal rail / `GND` (pin 11) | Ground connection | Unbroken Ground Planes on PCB layers 2 and 5 are essential ground return paths that also provide EMI shielding and protect sensors from switching currents |
@@ -361,9 +351,11 @@ The HYPER S3 ROCKET is a castellated SMT module that can be soldered directly on
 | Series | Edition | What's included | Notes |
 | --- | --- | --- | --- |
 | **MODULE** | Core SMT Module | All core charging, power and safety circuitry plus the ESP32-S3, on a single side with castellated edges | A 10k NTC and a 100k NTC must be soldered in place. `B+` is live, with onboard PMOS and NMOS reverse polarity protection |
-| **CHARGE** | Breadboard Ready | Adds pre-soldered male pin headers and a JST-style battery connector | NTC chip thermistors are supplied; remove them before fitting custom thin-film thermistors |
+| **CHARGE** | Breadboard Capable | Adds through-holes for pin headers (not supplied) and a JST-style battery connector | NTC chip thermistors are supplied; remove them before fitting custom thin-film thermistors |
 | **DATA** | Data Logger Edition | Adds the 4-bit MicroSD slot | Localized data acquisition |
 | **LOGGER** | Full Telemetry | MicroSD slot plus the 10-DoF sensor array | Flagship configuration |
+
+CHARGE, DATA and LOGGER have through-holes for pin headers (not supplied). The MODULE has none.
 
 ---
 

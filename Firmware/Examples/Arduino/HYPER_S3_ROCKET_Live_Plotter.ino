@@ -21,9 +21,12 @@
   Every mode key also refreshes the graph so it rescales to the new
   sensor; press the same key again for a manual refresh.
 
-  Works with either IMU fitted at 0x6B:
-    LSM6DS3TR-C (WHO_AM_I 0x6A) - current prototype
-    LSM6DSV32X  (WHO_AM_I 0x70) - next prototype
+  Works with any of these IMUs fitted at 0x6B:
+    LSM6DSV80X  (WHO_AM_I 0x73) - LOGGER
+    LSM6DSV32X  (WHO_AM_I 0x70) - earlier prototype
+    LSM6DS3TR-C (WHO_AM_I 0x6A) - earlier prototype
+  The accelerometer is plotted at +-16 g. On the LSM6DSV80X this is the
+  low-g channel; its +-80 g high-g channel is not read by this sketch.
   The MMC5603NJ magnetometer sits behind the IMU. It starts in
   pass-through mode (the ESP32 reads it directly); press p to have
   the IMU's sensor hub read it instead, and p again to switch back.
@@ -54,7 +57,7 @@ const uint32_t PLOT_INTERVAL_MS = 50;     // 20 lines per second
 const uint16_t FLUSH_LINES = 500;
 
 // ---------------- State ----------------
-enum ImuType { IMU_NONE, IMU_DS3TRC, IMU_DSV32X };
+enum ImuType { IMU_NONE, IMU_DS3TRC, IMU_DSV32X, IMU_DSV80X };
 ImuType imuType = IMU_NONE;
 bool magOK = false, baroOK = false;
 bool hubMode = false;                     // false = pass-through, true = sensor hub
@@ -95,8 +98,8 @@ float pressure;                           // Pa
 float gBiasX = 0, gBiasY = 0, gBiasZ = 0;
 float pressureBase = 101325.0;
 
-const float ACC_SCALE  = 0.000488;        // g per LSB at +-16 g (both IMUs)
-const float GYRO_SCALE = 0.070;           // dps per LSB at +-2000 dps (both IMUs)
+const float ACC_SCALE  = 0.000488;        // g per LSB at +-16 g (all IMUs)
+const float GYRO_SCALE = 0.070;           // dps per LSB at +-2000 dps (all IMUs)
 
 // SPL07-006 calibration coefficients
 int32_t c0, c1, c00, c10, c01, c11, c20, c21, c30, c31, c40;
@@ -132,6 +135,9 @@ int32_t signExtend(int32_t v, int bits) {
 }
 
 // ---------------- IMU ----------------
+// The LSM6DSV80X and LSM6DSV32X share these register addresses
+bool isDSV() { return imuType == IMU_DSV32X || imuType == IMU_DSV80X; }
+
 bool initIMU() {
   uint8_t id = readReg(IMU_ADDR, 0x0F);
 
@@ -145,11 +151,12 @@ bool initIMU() {
     delay(5);
     writeReg(IMU_ADDR, 0x1A, 0x04);              // MASTER_CONFIG: pass-through on
   }
-  else if (id == 0x70) {
-    imuType = IMU_DSV32X;
+  else if (id == 0x73 || id == 0x70) {
+    imuType = (id == 0x73) ? IMU_DSV80X : IMU_DSV32X;
     writeReg(IMU_ADDR, 0x12, 0x01); delay(50);   // CTRL3: software reset
     writeReg(IMU_ADDR, 0x12, 0x44);              // BDU + auto-increment
-    writeReg(IMU_ADDR, 0x17, 0x02);              // CTRL8: +-16 g
+    // CTRL8: +-16 g (the range code differs between the two parts)
+    writeReg(IMU_ADDR, 0x17, imuType == IMU_DSV80X ? 0x03 : 0x02);
     writeReg(IMU_ADDR, 0x15, 0x04);              // CTRL6: +-2000 dps
     writeReg(IMU_ADDR, 0x10, 0x06);              // CTRL1: accel 120 Hz, high performance
     writeReg(IMU_ADDR, 0x11, 0x06);              // CTRL2: gyro 120 Hz, high performance
@@ -272,7 +279,7 @@ void setPassThrough() {
     writeReg(IMU_ADDR, 0x19, 0x00);   // CTRL10_C: embedded functions off
     writeReg(IMU_ADDR, 0x1A, 0x04);   // MASTER_CONFIG: pass-through on
   }
-  else if (imuType == IMU_DSV32X) {
+  else if (isDSV()) {
     writeReg(IMU_ADDR, 0x01, 0x40);   // sensor hub bank
     writeReg(IMU_ADDR, 0x14, 0x00);   // MASTER_CONFIG: master off
     delay(20);
@@ -296,7 +303,7 @@ void setHub() {
     writeReg(IMU_ADDR, 0x19, 0x3C);   // CTRL10_C: embedded functions on (stage 3b value)
     writeReg(IMU_ADDR, 0x1A, 0x09);   // MASTER_CONFIG: master on + internal pull-ups
   }
-  else if (imuType == IMU_DSV32X) {
+  else if (isDSV()) {
     writeReg(IMU_ADDR, 0x03, readReg(IMU_ADDR, 0x03) | 0x40);   // IF_CFG: hub pull-ups on
     writeReg(IMU_ADDR, 0x01, 0x40);   // sensor hub bank
     writeReg(IMU_ADDR, 0x14, 0x00);   // MASTER_CONFIG: pass-through off
@@ -362,7 +369,7 @@ bool readMagRaw(uint8_t* b) {
 
   if (imuType == IMU_DS3TRC) return readRegs(IMU_ADDR, 0x2E, b, 6);  // SENSORHUB1..6_REG
 
-  // LSM6DSV32X: SENSOR_HUB_1..6 live in the sensor hub bank
+  // LSM6DSV80X / 32X: SENSOR_HUB_1..6 live in the sensor hub bank
   writeReg(IMU_ADDR, 0x01, 0x40);
   bool ok = readRegs(IMU_ADDR, 0x02, b, 6);
   writeReg(IMU_ADDR, 0x01, 0x00);
@@ -489,7 +496,8 @@ void printHelp() {
   msgln("Keys: a accel, g gyro, m mag, h height, b pressure, t temp, p mag path, l LEDs, z zero, x text, ? help");
   msg("Mag mode: "); msgln(hubMode ? "SENSOR HUB" : "PASS-THROUGH");
   msg("IMU: ");
-  msg(imuType == IMU_DS3TRC ? "LSM6DS3TR-C" : imuType == IMU_DSV32X ? "LSM6DSV32X" : "not found");
+  msg(imuType == IMU_DS3TRC ? "LSM6DS3TR-C" : imuType == IMU_DSV32X ? "LSM6DSV32X" :
+      imuType == IMU_DSV80X ? "LSM6DSV80X" : "not found");
   msg("  Mag: ");  msg(magLocked ? "LOCKED UP" : magOK ? "OK" : "not found");
   msg("  Baro: "); msgln(baroOK ? "OK" : "not found");
 }

@@ -4,14 +4,14 @@ The **STEMFORGE™ HYPER S3 ROCKET** is a production-grade development board, sm
 
 ---
 <p align="center">
-  <img src="getting-started/images/Hyper_S3_Rocket_Functional_Pinout_Diagram.avif" alt="Hyper S3 Rocket Functional Pinout Diagram" width="900">
+  <img src="getting-started/images/Hyper_S3_Rocket_Functional_Pinout_Diagram_2.png" alt="Hyper S3 Rocket Functional Pinout Diagram" width="900">
 </p>
 
 ## 📸 Visual Hardware Tour
 
 *   **Board Front & Back Views:** 
 <p align="center">
-  <img src="getting-started/images/Hyper_S3_Rocket_Board_Anatomy_Diagram.avif" alt="Hyper S3 Rocket Board Anatomy and Component Guide" width="900">
+  <img src="getting-started/images/Hyper_S3_Rocket_Board_Anatomy_Diagram_3.png" alt="Hyper S3 Rocket Board Anatomy and Component Guide" width="900">
 </p>
 
 ---
@@ -21,7 +21,6 @@ The **STEMFORGE™ HYPER S3 ROCKET** is a production-grade development board, sm
 *   **Commercial Aerospace & Space Flight:** Handles high-moisture launch environments and high-G deployment forces.
 *   **Autonomous Drone Flight Computers:** Includes Avionics, Data Logging and considerably more power with a Buck Boost regulator than any other tiny controller.
 *   **Off-Grid IoT & Solar Powered Nodes:** Features ultra-low-power **Ship Mode** to prevent battery drain during storage.
-*   **Life-Critical Medical Devices**: Dual-layer hardware temperature protection, undervoltage lockout (UVLO), overvoltage and overcurrent safeguards, and firmware-integrated fuel gauge telemetry.
 
 ---
 
@@ -33,7 +32,7 @@ The board integrates core peripheral functionality on every board:
 *   **External i2c pullups for ULP:** Will not conflict with internal i2c peripherals, and can even be hardware peripheral controlled from the Ultra Low Power RTC Domain.
 
 The board integrates key navigational components directly onto the PCB (LOGGER - refer to the full repository documentation for complete I2C addresses and hardware pin mappings):
-*   **STMicroelectronics LSM6DSV32XTR:** 6-Axis Motion IMU (up to 32G acceleration).
+*   **STMicroelectronics LSM6DSV80X:** 6-Axis Motion IMU (up to ±80 g acceleration).
 *   **Goertek SPL07-006 Altimeter:** Waterproof gel-filled cavity for relative flight height.
 *   **Texas Instruments BQ25188 PMIC:** Power management supporting software Ship Mode.
 *   **MEMSIC MMC5603NJ Compass:** 3-Axis Digital Magnetometer.
@@ -46,5 +45,5 @@ The board integrates key navigational components directly onto the PCB (LOGGER -
 *   **Flat SMD Pads:** Bottom-side expansion pads (GPIO 39, 40, 41, 42, and 47) optimized for daughterboards and compact permanent solder connections.
 
 <p align="center">
-  <img src="getting-started/images/Hyper_S3_Rocket_Pinout_GPIO-Allocation.avif" alt="Hyper S3 Rocket Pinout GPIO Allocation" width="900">
+  <img src="getting-started/images/Hyper_S3_Rocket_Pinout_GPIO-Allocation_2.png" alt="Hyper S3 Rocket Pinout GPIO Allocation" width="900">
 </p>

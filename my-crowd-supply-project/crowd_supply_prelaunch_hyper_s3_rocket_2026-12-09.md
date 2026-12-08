@@ -1,7 +1,7 @@
 <!--
 Project name: HYPER S3 ROCKET
 Project teaser: A 3–4 g ESP32 board for VR, rockets, off-grid and wearables, with solar charging, a double safety vault and up to 2 A power
-Video: Hyper_S3_Rocket_preview_v96_1080p.mp4 (for Crowd Supply to host and place); video thumbnail: prelaunch_video_thumbnail_1080p.jpg
+Video: images/Hyper_S3_Rocket_preview_v96_1080p.mp4, linked from its thumbnail images/prelaunch_video_thumbnail_1080p.jpg (Crowd Supply can swap this for an embedded player)
 Images: files in images/ (placement below is a suggestion)
 -->
 
@@ -9,7 +9,7 @@ Images: files in images/ (placement below is a suggestion)
 
 **Up to 2 A, a hardware battery safety vault, optional ±80 g 10-DoF motion sensing and MicroSD; includes a real-time clock, in a 20 × 33.5 mm package.**
 
-🟨 **[ Video 1: prelaunch video ]** 🟨
+[![Watch the HYPER S3 ROCKET pre-launch video](images/prelaunch_video_thumbnail_1080p.jpg)](images/Hyper_S3_Rocket_preview_v96_1080p.mp4)
 
 **HYPER S3 ROCKET** is a small ESP32-S3 board that looks after its own battery. Add the optional motion sensors and microSD, and it logs rockets and rides, or can transmit the movement of anything else, such as VR trackers.
 

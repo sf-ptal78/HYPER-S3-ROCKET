@@ -83,7 +83,7 @@ The same board goes much further. With a protected battery, solar charging and o
 - Castellated edges on every version, to solder onto your own design
 - Breadboard through-holes on all but the MODULE (pin headers not supplied)
 
-This is a development board and is not certified to any industry standard.
+Note, this is a development board and is not certified to any industry standard.
 
 ### Motion Sensing (LOGGER)
 

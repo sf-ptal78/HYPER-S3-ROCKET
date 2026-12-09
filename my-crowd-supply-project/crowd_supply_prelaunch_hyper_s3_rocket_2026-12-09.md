@@ -150,7 +150,7 @@ HYPER S3 ROCKET is not open-source hardware. The firmware examples are open; the
 
 - **Firmware examples:** Apache-2.0. Browse the [Arduino and MicroPython examples on GitHub](https://github.com/sf-ptal78/HYPER-S3-ROCKET/tree/main/Firmware/Examples).
 - **Schematics, layout and bill of materials:** not published. The design is proprietary and may not be copied, cloned or reverse engineered.
-- **LOGGER software:** closed, delivered by encrypted over-the-air update and licensed to your board. You can run your own firmware on any board.
+- **LOGGER software:** closed, delivered by encrypted over-the-air update and licensed to your board. This protects the integrity of the STEMFORGE Rockets & Engineering Challenge competitive events. You can run your own firmware on any board.
 
 ![A LOGGER board charging a small battery from a solar panel; the battery and panel are not included](images/solar_logger_white.jpg)
 

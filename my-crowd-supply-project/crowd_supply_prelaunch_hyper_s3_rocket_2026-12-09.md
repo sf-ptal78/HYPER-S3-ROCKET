@@ -74,7 +74,7 @@ The same board goes much further. With a protected battery, solar charging and o
 - ESP32-S3-MINI-1-N8: dual-core 240 MHz, Wi-Fi, Bluetooth LE (certification held by the radio module), 8 MB flash, no PSRAM
 - SiTime SiT1532 RTC oscillator, rated ±100 ppm (measured 6 ppm on one prototype)
 - Battery voltage and discharge-current sensing on one analog line
-- 16 external GPIOs (GPIO 1–14 plus UART Tx/Rx on GPIO 43/44)
+- 16 external GPIOs (GPIO 1–14 plus UART Tx/Rx on GPIO 43/44), plus SMD GPIO pads on the back: 5 on the LOGGER and DATA, 15 on the CHARGE and MODULE
 - Six-layer PCB with 1 oz copper and two unbroken ground planes
 - Program in Arduino, MicroPython or ESP-IDF
 

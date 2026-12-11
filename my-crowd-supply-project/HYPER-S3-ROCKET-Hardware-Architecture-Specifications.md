@@ -66,7 +66,7 @@ Four features work together to make the board useful well beyond a single sector
 
 | Capability | What you get | Why it matters |
 | --- | --- | --- |
-| **Onboard RTC** | SiTime nano-power MEMS oscillator, 14 RTC-domain GPIOs, ULP coprocessors, deep-sleep wake | Precise timestamps with no network, and months-long standby on a small cell |
+| **Onboard RTC** | SiTime nano-power MEMS oscillator, 14 RTC-domain GPIOs, ULP coprocessors, deep-sleep wake | Precise timestamps with no network, and deep-sleep wake for low-power standby |
 | **Double Safety Vault** | BQ25188 charger plus a discrete eFuse, supervisor and comparator, independent of firmware | Over-discharge, overvoltage, overcurrent and over-temperature faults are caught even if your code crashes |
 | **Battery telemetry** | Battery voltage and current sensed through one analog line, I²C-configurable charger, dual NTC inputs | Your firmware can report state of charge, load profile and thermal history, and adapt to the battery chemistry |
 | **Data logging** | 4-bit MicroSD, 10-DoF sensor array, dual isolated I²C buses | High-rate, vibration-tolerant logs of motion, pressure, temperature and your own external sensors |

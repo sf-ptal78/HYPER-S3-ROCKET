@@ -115,7 +115,7 @@ The main rail is a **Texas Instruments TPS631000** 2 MHz buck-boost regulator pr
 
 - **Seamless mode transitions:** the constant-frequency, peak-current-mode loop moves between buck, boost and a 3-cycle buck-boost crossover, keeping output ripple below **20 mV** and noise off the telemetry lines.
 - **True load disconnect:** shutdown mode physically isolates the load from the power train.
-- **Low standby draw:** **8 µA** quiescent current.
+- **Regulator Low standby draw:** **8 µA** quiescent current.
 
 ---
 

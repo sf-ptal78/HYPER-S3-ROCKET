@@ -4,7 +4,7 @@ Plug in USB Type-C or connect a solar panel, add the battery you choose, and the
 
 ## Designed to Protect Your Battery
 
-Mistakes happen: your code can crash, or a power lead can go in backwards. The charger IC protects the cell while it charges. While it discharges, two layers guard it, one of them a hardware lockout independent of your firmware, and every power input has reverse-polarity protection. The board disconnects the battery if its voltage goes too low or too high or the temperature sensor reads too hot, and it limits the current if the output is shorted or overloaded. Note: always use a hard case to help protect your battery from punctures.
+Mistakes happen: your code can crash, or a power lead can go in backwards. The charger IC protects the cell while it charges. While it discharges, two layers guard it, one of them a hardware lockout independent of your firmware, and every power input has reverse-polarity protection. The board disconnects the battery if its voltage goes too low or too high or the temperature sensor reads too hot, and it limits the current if the output is shorted or overloaded. Ships in storage mode: activate the battery rail with GPIO 21 in firmware. Examples are provided. Note: always use a hard case to help protect your battery from punctures.
 
 ## Compact & Precise
 
@@ -132,7 +132,7 @@ While our board design and LOGGER software are proprietary, our firmware example
 - **Firmware examples:** Apache-2.0. Browse the [Arduino and MicroPython examples on GitHub](https://github.com/sf-ptal78/HYPER-S3-ROCKET/tree/main/Firmware/Examples).
 - **LOGGER software:** closed, delivered by encrypted over-the-air update and licensed to your board. This protects the integrity of the STEMFORGE Rockets & Engineering Challenge competitive events. You can run your own firmware on any board.
 
-You can read our [hardware architecture and specifications](https://github.com/sf-ptal78/HYPER-S3-ROCKET/blob/main/my-crowd-supply-project/HYPER-S3-ROCKET-Hardware-Architecture-Specifications.md) and view the [pinout diagram](https://github.com/sf-ptal78/HYPER-S3-ROCKET/blob/main/my-crowd-supply-project/getting-started/images/Hyper_S3_Rocket_Functional_Pinout_Diagram_2.png) and [functional block diagram](https://github.com/sf-ptal78/HYPER-S3-ROCKET/blob/main/my-crowd-supply-project/getting-started/images/Hyper-S3-Rocket-Functional-Block-Diagram.png) on GitHub. If you'd like to contribute, feel free to [open an issue](https://github.com/sf-ptal78/HYPER-S3-ROCKET/issues) with questions about the example firmware or [submit a pull request](https://github.com/sf-ptal78/HYPER-S3-ROCKET/pulls) to suggest changes.
+You can read our [hardware architecture and specifications](https://github.com/sf-ptal78/HYPER-S3-ROCKET/blob/main/my-crowd-supply-project/HYPER-S3-ROCKET-Hardware-Architecture-Specifications.md) and view the [pinout diagram](https://github.com/sf-ptal78/HYPER-S3-ROCKET/blob/main/my-crowd-supply-project/getting-started/images/Hyper_S3_Rocket_Functional_Pinout_Diagram.png) and [functional block diagram](https://github.com/sf-ptal78/HYPER-S3-ROCKET/blob/main/my-crowd-supply-project/getting-started/images/Hyper-S3-Rocket-Functional-Block-Diagram.png) on GitHub. If you'd like to contribute, feel free to [open an issue](https://github.com/sf-ptal78/HYPER-S3-ROCKET/issues) with questions about the example firmware or [submit a pull request](https://github.com/sf-ptal78/HYPER-S3-ROCKET/pulls) to suggest changes.
 
 ## Interested in This Project?
 

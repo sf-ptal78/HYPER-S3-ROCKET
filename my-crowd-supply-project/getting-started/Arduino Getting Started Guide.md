@@ -1,43 +1,47 @@
-# 🛸 How to Setup Your Hyper-S3-Rocket board
+# Arduino Setup for HYPER S3 ROCKET
 
-Follow these **3 easy steps** so you can upload your code the easy way!
+Three steps to your first upload.
 
----
+## Step 1: Put the board in upload mode
 
-### ⚡ Step 1: The Magic Button Trick
-Before changing any computer settings, we need to wake up the Rocket's hidden programming mode so your computer can recognize it.
+The first upload needs the bootloader. After that, uploads usually work without the buttons.
 
-1. **Plug your Rocket board** into your computer with a USB-C cable.
-2. Press and **HOLD the BOOT button** on your board and...
-3. Tap the **RESET button** once, then **let go of the BOOT button**. 
+1. Connect the board with a data-capable USB-C cable.
+2. Hold **BOOT**.
+3. Tap **RESET**, then release **BOOT**.
 
----
+## Step 2: Choose the board settings
 
-### 📦 Step 2: Click the Board Settings
-Open the **Tools** menu at the top of your Arduino IDE screen and match these choices exactly:
+In the **Tools** menu, set:
 
-* 🎛️ **Board:** ➔ `esp32` ➔ **`ESP32S3 Dev Module`** Need 💡 Look on.
-* ⚡ **USB CDC On Boot:** ➔ **`Enabled`**
-* 🔌 **USB Mode:** ➔ **`Hardware CDC and JTAG`**
-* 📦 **Upload Mode:** ➔ **`TinyUSB`**
-* 💾 **PSRAM:** ➔ **`Disabled`**
-* 🧠 **Flash Size:** ➔ **`8MB (64Mb)`**
-* 📟 **Port:** ➔ Choose the one that now says **`ESP32 Family Device`**!
+| Setting | Value |
+| :--- | :--- |
+| Board | **ESP32S3 Dev Module** (under esp32) |
+| USB CDC On Boot | **Enabled** |
+| USB Mode | **Hardware CDC and JTAG** |
+| Flash Size | **8MB (64Mb)** |
+| Partition Scheme | **8M with spiffs** (or any 8 MB scheme) |
+| PSRAM | **Disabled** |
+| Port | The port for the ESP32-S3 |
 
-> 💡 **Don't see the `esp32` option?**  
-> Don't worry! Go to **Tools** ➔ **Board** ➔ **Boards Manager...** right at the top of the menu. Type **esp32** into the search bar, find the one by **Espressif Systems**, and click the blue **Install** button. Once it finishes downloading, your esp32 option will appear in the menu! Then select the **ESP32S3 Dev Module**.
+> Examples that make the board appear as a USB drive (`MSD_4bit_SDMMC_Storage`, `Flash_Mass_Storage_Device`) need **USB Mode: USB-OTG (TinyUSB)** instead.
 
----
+If **ESP32S3 Dev Module** isn't listed, open **Tools > Board > Boards Manager**, search for **esp32** and install the package by Espressif Systems.
 
-### 🎉 Step 3: Flash and Play!
-1. Click **Upload (➔)**.
-2. When the console reads **"Hard resetting via ..."**, press the **RESET button** once on your board.
-3. Open the Serial Monitor to view output.
+## Step 3: Upload and run
 
----
+1. Click **Upload**.
+2. When the console shows `Hard resetting via RTS pin...`, tap **RESET** if the sketch doesn't start by itself.
+3. Open the **Serial Monitor** at 115200 baud.
 
-### ⚠️ Two Golden Rules for the Serial Monitor
-* 🔒 **Close BEFORE you Upload:** Close the Serial Monitor before clicking Upload to prevent port lockouts.
-* 🛰️ **Open to Unblock the Clock:** Press **Ctrl + Shift + M** to flush the channel if any timing becomes erratic.
+## Tips
 
-**That's it!** No need to toggle the buttons again (unless it hangs). Rocket knows exactly what to do. Uploading new code is fun, easy, and completely hands-free! 🚀✨
+- Close the Serial Monitor before uploading if the port is busy.
+- On battery power, set **GPIO 21 high** in `setup()` to switch the battery rail on:
+  ```cpp
+  pinMode(21, OUTPUT);
+  digitalWrite(21, HIGH);
+  ```
+- Sketches that wait for `Serial` only start once the Serial Monitor is open.
+
+Example sketches are in [`Firmware/Examples/Arduino`](../../Firmware/Examples/Arduino).

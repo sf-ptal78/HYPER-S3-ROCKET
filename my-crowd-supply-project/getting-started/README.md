@@ -7,7 +7,7 @@
 | CHARGE, DATA, MODULE | MicroPython, ready to use |
 | LOGGER | Flight logging and 3D replay. Updates come from the [STEM FORGE Firmware Hub](https://stemforge-firmware-hub-ptal.fly.dev/) |
 
-**Storage mode:** every board ships with the battery rail switched off. When running from a battery, your code must set **GPIO 21 high** to switch the rail on. From USB-C the board runs either way.
+**Storage mode:** the battery is disconnected until your code sets **GPIO 21 high**. Until then it won't power the board or charge.
 
 ## Option 1: MicroPython with Thonny (CHARGE, DATA, MODULE)
 

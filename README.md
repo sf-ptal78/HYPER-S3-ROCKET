@@ -12,10 +12,10 @@ HYPER S3 ROCKET is an ESP32-S3 development board with charging, battery protecti
 
 It started as a flight logger for school water rockets and suits any small, battery-powered project: wearables, off-grid sensor nodes, ride and motion logging, and products of your own.
 
-- **Triple Safety Vault.** Three layers look after the battery: the charger IC, an independent hardware lockout (load switch, supervisor and comparators) that disconnects the battery on undervoltage, overvoltage or over-temperature without relying on your firmware, and firmware monitoring that reads the battery and can lock it out by driving GPIO 21 low.
+- **Triple Safety Vault:** double hardware safety (charger IC plus an independent lockout) and active monitoring, where firmware can lock out the battery with GPIO 21.
 - **Fuel gauge.** A MAX17260 reports battery voltage, current and state of charge over I²C.
 - **Battery connection status.** GPIO 16 tells your firmware whether the battery is connected correctly, reversed, or missing.
-- **Storage mode.** Boards ship with the battery rail off. Firmware switches it on with GPIO 21.
+- **Storage mode.** Boards ship with the battery disconnected, so it neither drains nor charges. Firmware connects it with GPIO 21.
 - **Low-power ready.** About 80 µA expected in deep sleep, with GPIO 1–14 on the RTC domain for wake-up and the ULP coprocessor.
 
 Full details: [Hardware Architecture & Specifications](my-crowd-supply-project/HYPER-S3-ROCKET-Hardware-Architecture-Specifications.md)
@@ -46,7 +46,7 @@ Full details: [Hardware Architecture & Specifications](my-crowd-supply-project/H
 | **Battery** | Single cell (1S) Li-ion, Li-Po or LiFePO4. Not included |
 | **Charger** | TI BQ25188, I²C configurable, charge current up to 1 A |
 | **3.3 V output** | TI TPS631000 buck-boost: 2 A with 3.0 V or more in, 1.5 A with 2.7 V or more in |
-| **Battery protection** | Triple Safety Vault: charger IC, hardware lockout (load switch, TLV803E supervisor, TLV4031 and TLV4021 comparators) and battery monitoring |
+| **Battery protection** | Triple Safety Vault: double hardware safety (charger IC, plus a TLV803E/TLV4031/TLV4021 lockout) and active monitoring |
 | **Battery monitoring** | MAX17260 fuel gauge (voltage, current, state of charge) and battery connection status on GPIO 16 |
 | **Timekeeping** | SiTime SiT1532 32.768 kHz RTC oscillator, rated ±100 ppm (measured 6 ppm on one prototype) |
 | **GPIO** | 16 on the edge pins (GPIO 1–14, UART Tx/Rx on 43/44), plus SMD pads on the back: 5 on LOGGER and DATA, 18 on CHARGE and MODULE |
@@ -90,17 +90,17 @@ Every version has castellated edges for soldering onto your own board. Pin heade
 
 ### Triple Safety Vault
 
-Three layers look after the battery:
+The Triple Safety Vault is double hardware safety plus active monitoring:
 
-1. **Charger:** the BQ25188 protects the cell while it charges and discharges.
-2. **Hardware:** an independent lockout switches the battery rail off on discharge faults, without relying on your firmware.
-3. **Monitored:** your firmware reads the battery's voltage, current, state of charge and connection status, and reacts. It can lock out the battery itself at any time by driving GPIO 21 low.
+1. **Hardware safety 1, charger:** the BQ25188 protects the cell on charge and discharge.
+2. **Hardware safety 2, lockout:** disconnects the battery on faults, charging or discharging, without firmware.
+3. **Active monitoring:** firmware reads the battery and can lock it out with GPIO 21 low.
 
 <p align="center">
-  <img src="my-crowd-supply-project/getting-started/images/Hyper_S3_Rocket_Triple_Safety_Vault.png" alt="HYPER S3 ROCKET Triple Safety Vault: charger, hardware and monitored protection" width="800">
+  <img src="my-crowd-supply-project/getting-started/images/Hyper_S3_Rocket_Triple_Safety_Vault.png" alt="HYPER S3 ROCKET Triple Safety Vault: double hardware safety plus active monitoring" width="800">
 </p>
 
-- **Storage mode and firmware lockout:** the battery rail stays off until firmware drives GPIO 21 high, and firmware can switch it off again at any time by driving GPIO 21 low. After a hardware lockout, firmware switches the rail on again once the fault has cleared.
+- **Storage mode and firmware lockout:** GPIO 21 high connects the battery, low disconnects it. While disconnected it neither drains nor charges. After a lockout, set GPIO 21 high again once the fault clears.
 - **Reverse polarity:** Schottky diodes on `VIN` and USB, and a MOSFET stage on the battery input.
 - **ESD protection:** on USB (`VUSB`, `D+`, `D−`), `VIN`, `VOUT` and the battery input. The GPIOs rely on the ESP32-S3's built-in protection.
 - **Battery input:** up to 6 V on the JST connector and `B+` pad. Single-cell batteries only.

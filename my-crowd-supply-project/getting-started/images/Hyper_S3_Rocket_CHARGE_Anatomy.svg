@@ -411,7 +411,7 @@
 <circle cx="434" cy="1342" r="12.5" fill="#fff" stroke="#1a1a1a" stroke-width="1.6"/><text x="434" y="1346.5" font-size="12.5" font-weight="700" text-anchor="middle" fill="#1a1a1a">20</text>
 <text x="456" y="1347.5" font-size="16" fill="#222">Blue LED</text>
 <circle cx="434" cy="1372" r="12.5" fill="#fff" stroke="#1a1a1a" stroke-width="1.6"/><text x="434" y="1376.5" font-size="12.5" font-weight="700" text-anchor="middle" fill="#1a1a1a">21</text>
-<text x="456" y="1377.5" font-size="16" fill="#222">TLV4021 under-temperature comparator</text>
+<text x="456" y="1377.5" font-size="16" fill="#222">TLV4021 over-temperature comparator</text>
 <circle cx="434" cy="1402" r="12.5" fill="#fff" stroke="#1a1a1a" stroke-width="1.6"/><text x="434" y="1406.5" font-size="12.5" font-weight="700" text-anchor="middle" fill="#1a1a1a">22</text>
 <text x="456" y="1407.5" font-size="16" fill="#222">BOOT switch</text>
 <circle cx="434" cy="1432" r="12.5" fill="#fff" stroke="#1a1a1a" stroke-width="1.6"/><text x="434" y="1436.5" font-size="12.5" font-weight="700" text-anchor="middle" fill="#1a1a1a">23</text>

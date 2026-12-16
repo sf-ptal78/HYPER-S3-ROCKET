@@ -1,227 +1,259 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 2360 2371" width="2360" height="2371" font-family="Inter, Helvetica, Arial, sans-serif">
-<rect width="2360" height="2371" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 2360 2771" width="2360" height="2771" font-family="Inter, Helvetica, Arial, sans-serif">
+<rect width="2360" height="2771" fill="#fff"/>
 <text x="1180" y="126" text-anchor="middle" font-size="104" font-weight="800" fill="#1a365d" letter-spacing="-1">Hyper S3 Rocket</text>
 <text x="1180" y="204" text-anchor="middle" font-size="44" font-weight="700" fill="#643c14" letter-spacing="9">TRIPLE SAFETY VAULT</text>
 <path d="M33 99H471L560 190H670" fill="none" stroke="#643c14" stroke-width="3"/>
 <path d="M2320 99H1882L1793 190H1683" fill="none" stroke="#643c14" stroke-width="3"/>
-<rect x="33" y="268" width="470" height="120" rx="14" fill="#5c3a1d"/>
-<text x="268" y="340" text-anchor="middle" font-size="34" font-weight="800" fill="#fff">PROTECTION</text>
-<rect x="519.0" y="268" width="592.0" height="120" rx="14" fill="#2280d6"/>
-<text x="815.0" y="324" text-anchor="middle" font-size="36" font-weight="800" fill="#fff" letter-spacing="2">CHARGER</text>
-<text x="815.0" y="362" text-anchor="middle" font-size="24" font-weight="500" fill="#fff" opacity=".92">BQ25188</text>
-<rect x="1127.0" y="268" width="592.0" height="120" rx="14" fill="#e5403f"/>
-<text x="1423.0" y="324" text-anchor="middle" font-size="36" font-weight="800" fill="#fff" letter-spacing="2">HARDWARE</text>
-<text x="1423.0" y="362" text-anchor="middle" font-size="24" font-weight="500" fill="#fff" opacity=".92">Load switch, supervisor, comparators, diodes</text>
-<rect x="1735.0" y="268" width="592.0" height="120" rx="14" fill="#23a455"/>
-<text x="2031.0" y="324" text-anchor="middle" font-size="36" font-weight="800" fill="#fff" letter-spacing="2">MONITORED</text>
-<text x="2031.0" y="362" text-anchor="middle" font-size="24" font-weight="500" fill="#fff" opacity=".92">Your firmware reads and reacts</text>
-<rect x="33" y="400" width="470" height="100" rx="12" fill="#f5efe8"/>
-<rect x="33" y="400" width="8" height="100" rx="4" fill="#5c3a1d"/>
-<text x="67" y="460.0" font-size="29" font-weight="700" fill="#4a2f17">Battery undervoltage</text>
-<rect x="519.0" y="400" width="592.0" height="100" rx="12" fill="#e2eefa"/>
-<circle cx="563.0" cy="450.0" r="19" fill="#2280d6"/><path d="M553.0 451.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="599.0" y="460.0" font-size="27" font-weight="500" fill="#1f2937">Discharge cut-off (BATUVLO)</text>
-<rect x="1127.0" y="400" width="592.0" height="100" rx="12" fill="#fde3e2"/>
-<circle cx="1171.0" cy="450.0" r="19" fill="#e5403f"/><path d="M1161.0 451.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1207.0" y="460.0" font-size="27" font-weight="500" fill="#1f2937">Lockout at about 2.6 V (TLV803E)</text>
-<rect x="1735.0" y="400" width="592.0" height="100" rx="12" fill="#e1f4e7"/>
-<g transform="translate(2245.0 418.0) scale(2.6667)" fill="none" stroke="#4a2f17" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 10.5v3M5.5 10v4M8.5 10v4M11.5 10v4"/></g>
-<circle cx="1779.0" cy="450.0" r="19" fill="#23a455"/><path d="M1769.0 451.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1815.0" y="460.0" font-size="27" font-weight="500" fill="#1f2937">Cell voltage</text>
-<rect x="33" y="512" width="214" height="212" rx="12" fill="#ebe1d6"/>
-<rect x="33" y="512" width="8" height="212" rx="4" fill="#5c3a1d"/>
-<text x="59" y="628.0" font-size="27" font-weight="700" fill="#4a2f17">Over­voltage</text>
-<rect x="255" y="512" width="248" height="100" rx="12" fill="#f5efe8"/>
-<text x="277" y="571.0" font-size="24" font-weight="600" fill="#4a2f17">Battery</text>
-<rect x="255" y="624" width="248" height="100" rx="12" fill="#f5efe8"/>
-<text x="277" y="683.0" font-size="24" font-weight="600" fill="#4a2f17">Input: VIN, USB</text>
-<rect x="519.0" y="512" width="592.0" height="100" rx="12" fill="#e2eefa"/>
-<circle cx="563.0" cy="562.0" r="19" fill="#2280d6"/><path d="M553.0 563.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="599.0" y="572.0" font-size="27" font-weight="500" fill="#1f2937">Charge voltage regulation</text>
-<rect x="1127.0" y="512" width="592.0" height="100" rx="12" fill="#fde3e2"/>
-<circle cx="1171.0" cy="562.0" r="19" fill="#e5403f"/><path d="M1161.0 563.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1207.0" y="572.0" font-size="27" font-weight="500" fill="#1f2937">Lockout at about 4.6 V (TLV4031)</text>
-<rect x="1735.0" y="512" width="592.0" height="100" rx="12" fill="#e1f4e7"/>
-<g transform="translate(2245.0 530.0) scale(2.6667)" fill="none" stroke="#4a2f17" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 10.5v3M5.5 10v4M8.5 10v4M11.5 10v4"/></g>
-<circle cx="1779.0" cy="562.0" r="19" fill="#23a455"/><path d="M1769.0 563.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1815.0" y="572.0" font-size="27" font-weight="500" fill="#1f2937">Cell voltage</text>
-<rect x="519.0" y="624" width="592.0" height="100" rx="12" fill="#e2eefa"/>
-<circle cx="563.0" cy="674.0" r="19" fill="#2280d6"/><path d="M553.0 675.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="599.0" y="667.5" font-size="27" font-weight="500" fill="#1f2937">Input overvoltage protection, 18 V</text>
-<text x="599.0" y="700.5" font-size="27" font-weight="500" fill="#1f2937">tolerant</text>
-<rect x="1127.0" y="624" width="592.0" height="100" rx="12" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="2" stroke-dasharray="8 7"/>
-<line x1="1405.0" y1="674.0" x2="1441.0" y2="674.0" stroke="#c4cbd6" stroke-width="4" stroke-linecap="round"/>
-<rect x="1735.0" y="624" width="592.0" height="100" rx="12" fill="#e1f4e7"/>
-<g transform="translate(2245.0 642.0) scale(2.6667)" fill="none" stroke="#4a2f17" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><path d="M13 2 4.5 13.5H11L10 22l9.5-12H13z" stroke-linejoin="round"/></g>
-<circle cx="1779.0" cy="674.0" r="19" fill="#23a455"/><path d="M1769.0 675.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1815.0" y="684.0" font-size="27" font-weight="500" fill="#1f2937">Input status</text>
-<rect x="33" y="736" width="214" height="212" rx="12" fill="#ebe1d6"/>
-<rect x="33" y="736" width="8" height="212" rx="4" fill="#5c3a1d"/>
-<text x="59" y="852.0" font-size="27" font-weight="700" fill="#4a2f17">Temper­ature</text>
-<rect x="255" y="736" width="248" height="100" rx="12" fill="#f5efe8"/>
-<text x="277" y="795.0" font-size="24" font-weight="600" fill="#4a2f17">Over-temperature</text>
-<rect x="255" y="848" width="248" height="100" rx="12" fill="#f5efe8"/>
-<text x="277" y="907.0" font-size="24" font-weight="600" fill="#4a2f17">Under-temperature</text>
-<rect x="519.0" y="736" width="592.0" height="100" rx="12" fill="#e2eefa"/>
-<circle cx="563.0" cy="786.0" r="19" fill="#2280d6"/><path d="M553.0 787.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="599.0" y="796.0" font-size="27" font-weight="500" fill="#1f2937">Charging paused or slowed (10k NTC)</text>
-<rect x="1127.0" y="736" width="592.0" height="100" rx="12" fill="#fde3e2"/>
-<circle cx="1171.0" cy="786.0" r="19" fill="#e5403f"/><path d="M1161.0 787.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1207.0" y="796.0" font-size="27" font-weight="500" fill="#1f2937">Lockout (TLV4021, 100k NTC)</text>
-<rect x="1735.0" y="736" width="592.0" height="100" rx="12" fill="#e1f4e7"/>
-<g transform="translate(2245.0 754.0) scale(2.6667)" fill="none" stroke="#4a2f17" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><path d="M13 2 4.5 13.5H11L10 22l9.5-12H13z" stroke-linejoin="round"/></g>
-<circle cx="1779.0" cy="786.0" r="19" fill="#23a455"/><path d="M1769.0 787.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1815.0" y="796.0" font-size="27" font-weight="500" fill="#1f2937">NTC fault flag</text>
-<rect x="519.0" y="848" width="592.0" height="100" rx="12" fill="#e2eefa"/>
-<circle cx="563.0" cy="898.0" r="19" fill="#2280d6"/><path d="M553.0 899.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="599.0" y="891.5" font-size="27" font-weight="500" fill="#1f2937">Charging paused when cold</text>
-<text x="599.0" y="924.5" font-size="27" font-weight="500" fill="#1f2937">(10k NTC)</text>
-<rect x="1127.0" y="848" width="592.0" height="100" rx="12" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="2" stroke-dasharray="8 7"/>
-<line x1="1405.0" y1="898.0" x2="1441.0" y2="898.0" stroke="#c4cbd6" stroke-width="4" stroke-linecap="round"/>
-<rect x="1735.0" y="848" width="592.0" height="100" rx="12" fill="#e1f4e7"/>
-<g transform="translate(2245.0 866.0) scale(2.6667)" fill="none" stroke="#4a2f17" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><path d="M13 2 4.5 13.5H11L10 22l9.5-12H13z" stroke-linejoin="round"/></g>
-<circle cx="1779.0" cy="898.0" r="19" fill="#23a455"/><path d="M1769.0 899.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1815.0" y="908.0" font-size="27" font-weight="500" fill="#1f2937">NTC fault flag</text>
-<rect x="33" y="960" width="470" height="100" rx="12" fill="#f5efe8"/>
-<rect x="33" y="960" width="8" height="100" rx="4" fill="#5c3a1d"/>
-<text x="67" y="1020.0" font-size="29" font-weight="700" fill="#4a2f17">Overcurrent and short circuit</text>
-<rect x="519.0" y="960" width="592.0" height="100" rx="12" fill="#e2eefa"/>
-<circle cx="563.0" cy="1010.0" r="19" fill="#2280d6"/><path d="M553.0 1011.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="599.0" y="1020.0" font-size="27" font-weight="500" fill="#1f2937">Battery discharge current limit</text>
-<rect x="1127.0" y="960" width="592.0" height="100" rx="12" fill="#fde3e2"/>
-<circle cx="1171.0" cy="1010.0" r="19" fill="#e5403f"/><path d="M1161.0 1011.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1207.0" y="1020.0" font-size="27" font-weight="500" fill="#1f2937">3.3 V regulator current limit</text>
-<rect x="1735.0" y="960" width="592.0" height="100" rx="12" fill="#e1f4e7"/>
-<g transform="translate(2245.0 978.0) scale(2.6667)" fill="none" stroke="#4a2f17" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 10.5v3M5.5 10v4M8.5 10v4M11.5 10v4"/></g>
-<circle cx="1779.0" cy="1010.0" r="19" fill="#23a455"/><path d="M1769.0 1011.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1815.0" y="1020.0" font-size="27" font-weight="500" fill="#1f2937">Battery current</text>
-<rect x="33" y="1072" width="214" height="212" rx="12" fill="#ebe1d6"/>
-<rect x="33" y="1072" width="8" height="212" rx="4" fill="#5c3a1d"/>
-<text x="59" y="1171.0" font-size="27" font-weight="700" fill="#4a2f17">Reverse</text>
-<text x="59" y="1205.0" font-size="27" font-weight="700" fill="#4a2f17">polarity</text>
-<rect x="255" y="1072" width="248" height="100" rx="12" fill="#f5efe8"/>
-<text x="277" y="1115.5" font-size="24" font-weight="600" fill="#4a2f17">Input power:</text>
-<text x="277" y="1146.5" font-size="24" font-weight="600" fill="#4a2f17">VIN, USB</text>
-<rect x="255" y="1184" width="248" height="100" rx="12" fill="#f5efe8"/>
-<text x="277" y="1227.5" font-size="24" font-weight="600" fill="#4a2f17">Battery power:</text>
-<text x="277" y="1258.5" font-size="24" font-weight="600" fill="#4a2f17">JST, B+</text>
-<rect x="519.0" y="1072" width="592.0" height="100" rx="12" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="2" stroke-dasharray="8 7"/>
-<line x1="797.0" y1="1122.0" x2="833.0" y2="1122.0" stroke="#c4cbd6" stroke-width="4" stroke-linecap="round"/>
-<rect x="1127.0" y="1072" width="592.0" height="100" rx="12" fill="#fde3e2"/>
-<circle cx="1171.0" cy="1122.0" r="19" fill="#e5403f"/><path d="M1161.0 1123.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1207.0" y="1115.5" font-size="27" font-weight="500" fill="#1f2937">Schottky diodes, 2 A, also stop VIN</text>
-<text x="1207.0" y="1148.5" font-size="27" font-weight="500" fill="#1f2937">and USB back-feeding each other</text>
-<rect x="1735.0" y="1072" width="592.0" height="100" rx="12" fill="#e1f4e7"/>
-<g transform="translate(2245.0 1090.0) scale(2.6667)" fill="none" stroke="#4a2f17" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><path d="M13 2 4.5 13.5H11L10 22l9.5-12H13z" stroke-linejoin="round"/></g>
-<circle cx="1779.0" cy="1122.0" r="19" fill="#23a455"/><path d="M1769.0 1123.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1815.0" y="1132.0" font-size="27" font-weight="500" fill="#1f2937">Input power good</text>
-<rect x="519.0" y="1184" width="592.0" height="100" rx="12" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="2" stroke-dasharray="8 7"/>
-<line x1="797.0" y1="1234.0" x2="833.0" y2="1234.0" stroke="#c4cbd6" stroke-width="4" stroke-linecap="round"/>
-<rect x="1127.0" y="1184" width="592.0" height="100" rx="12" fill="#fde3e2"/>
-<circle cx="1171.0" cy="1234.0" r="19" fill="#e5403f"/><path d="M1161.0 1235.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1207.0" y="1244.0" font-size="27" font-weight="500" fill="#1f2937">MOSFET reverse-polarity stage</text>
-<rect x="1735.0" y="1184" width="592.0" height="100" rx="12" fill="#e1f4e7"/>
-<g transform="translate(2245.0 1202.0) scale(2.6667)" fill="none" stroke="#4a2f17" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><path d="M2 12c2.2-7 4.8-7 7 0s4.8 7 7 0 4.8-7 6-3"/></g>
-<circle cx="1779.0" cy="1234.0" r="19" fill="#23a455"/><path d="M1769.0 1235.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1815.0" y="1227.5" font-size="27" font-weight="500" fill="#1f2937">1S battery connection status</text>
-<text x="1815.0" y="1260.5" font-size="27" font-weight="500" fill="#1f2937">(GPIO 16), see below</text>
-<rect x="33" y="1296" width="470" height="100" rx="12" fill="#f5efe8"/>
-<rect x="33" y="1296" width="8" height="100" rx="4" fill="#5c3a1d"/>
-<text x="67" y="1356.0" font-size="29" font-weight="700" fill="#4a2f17">ESD</text>
-<rect x="519.0" y="1296" width="592.0" height="100" rx="12" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="2" stroke-dasharray="8 7"/>
-<line x1="797.0" y1="1346.0" x2="833.0" y2="1346.0" stroke="#c4cbd6" stroke-width="4" stroke-linecap="round"/>
-<rect x="1127.0" y="1296" width="592.0" height="100" rx="12" fill="#fde3e2"/>
-<circle cx="1171.0" cy="1346.0" r="19" fill="#e5403f"/><path d="M1161.0 1347.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1207.0" y="1356.0" font-size="27" font-weight="500" fill="#1f2937">TVS on USB, VIN, VOUT and battery</text>
-<rect x="1735.0" y="1296" width="592.0" height="100" rx="12" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="2" stroke-dasharray="8 7"/>
-<line x1="2013.0" y1="1346.0" x2="2049.0" y2="1346.0" stroke="#c4cbd6" stroke-width="4" stroke-linecap="round"/>
-<rect x="33" y="1408" width="470" height="100" rx="12" fill="#f5efe8"/>
-<rect x="33" y="1408" width="8" height="100" rx="4" fill="#5c3a1d"/>
-<text x="67" y="1468.0" font-size="29" font-weight="700" fill="#4a2f17">Charge control</text>
-<rect x="519.0" y="1408" width="592.0" height="100" rx="12" fill="#e2eefa"/>
-<circle cx="563.0" cy="1458.0" r="19" fill="#2280d6"/><path d="M553.0 1459.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="599.0" y="1451.5" font-size="27" font-weight="500" fill="#1f2937">Current limit, termination and safety</text>
-<text x="599.0" y="1484.5" font-size="27" font-weight="500" fill="#1f2937">timer</text>
-<rect x="1127.0" y="1408" width="592.0" height="100" rx="12" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="2" stroke-dasharray="8 7"/>
-<line x1="1405.0" y1="1458.0" x2="1441.0" y2="1458.0" stroke="#c4cbd6" stroke-width="4" stroke-linecap="round"/>
-<rect x="1735.0" y="1408" width="592.0" height="100" rx="12" fill="#e1f4e7"/>
-<g transform="translate(2245.0 1426.0) scale(2.6667)" fill="none" stroke="#4a2f17" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><rect x="6" y="6" width="12" height="12" rx="1.5"/><path d="M9 6V3M12 6V3M15 6V3M9 21v-3M12 21v-3M15 21v-3M6 9H3M6 12H3M6 15H3M21 9h-3M21 12h-3M21 15h-3"/></g>
-<g transform="translate(2169.0 1426.0) scale(2.6667)" fill="none" stroke="#4a2f17" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><path d="M13 2 4.5 13.5H11L10 22l9.5-12H13z" stroke-linejoin="round"/></g>
-<circle cx="1779.0" cy="1458.0" r="19" fill="#23a455"/><path d="M1769.0 1459.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1815.0" y="1451.5" font-size="27" font-weight="500" fill="#1f2937">Charge status and</text>
-<text x="1815.0" y="1484.5" font-size="27" font-weight="500" fill="#1f2937">interrupt</text>
-<rect x="33" y="1520" width="470" height="100" rx="12" fill="#f5efe8"/>
-<rect x="33" y="1520" width="8" height="100" rx="4" fill="#5c3a1d"/>
-<text x="67" y="1563.0" font-size="29" font-weight="700" fill="#4a2f17">Storage mode and firmware</text>
-<text x="67" y="1597.0" font-size="29" font-weight="700" fill="#4a2f17">lockout</text>
-<rect x="519.0" y="1520" width="592.0" height="100" rx="12" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="2" stroke-dasharray="8 7"/>
-<line x1="797.0" y1="1570.0" x2="833.0" y2="1570.0" stroke="#c4cbd6" stroke-width="4" stroke-linecap="round"/>
-<rect x="1127.0" y="1520" width="592.0" height="100" rx="12" fill="#fde3e2"/>
-<circle cx="1171.0" cy="1570.0" r="19" fill="#e5403f"/><path d="M1161.0 1571.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1207.0" y="1580.0" font-size="27" font-weight="500" fill="#1f2937">Battery rail off until enabled (GPIO 21)</text>
-<rect x="1735.0" y="1520" width="592.0" height="100" rx="12" fill="#e1f4e7"/>
-<g transform="translate(2245.0 1538.0) scale(2.6667)" fill="none" stroke="#4a2f17" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><rect x="6" y="6" width="12" height="12" rx="1.5"/><path d="M9 6V3M12 6V3M15 6V3M9 21v-3M12 21v-3M15 21v-3M6 9H3M6 12H3M6 15H3M21 9h-3M21 12h-3M21 15h-3"/></g>
-<circle cx="1779.0" cy="1570.0" r="19" fill="#23a455"/><path d="M1769.0 1571.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1815.0" y="1563.5" font-size="27" font-weight="500" fill="#1f2937">Lockout: drive GPIO 21 low to</text>
-<text x="1815.0" y="1596.5" font-size="27" font-weight="500" fill="#1f2937">switch the battery rail off</text>
-<rect x="33" y="1632" width="470" height="100" rx="12" fill="#f5efe8"/>
-<rect x="33" y="1632" width="8" height="100" rx="4" fill="#5c3a1d"/>
-<text x="67" y="1692.0" font-size="29" font-weight="700" fill="#4a2f17">State of charge</text>
-<rect x="519.0" y="1632" width="592.0" height="100" rx="12" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="2" stroke-dasharray="8 7"/>
-<line x1="797.0" y1="1682.0" x2="833.0" y2="1682.0" stroke="#c4cbd6" stroke-width="4" stroke-linecap="round"/>
-<rect x="1127.0" y="1632" width="592.0" height="100" rx="12" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="2" stroke-dasharray="8 7"/>
-<line x1="1405.0" y1="1682.0" x2="1441.0" y2="1682.0" stroke="#c4cbd6" stroke-width="4" stroke-linecap="round"/>
-<rect x="1735.0" y="1632" width="592.0" height="100" rx="12" fill="#e1f4e7"/>
-<g transform="translate(2245.0 1650.0) scale(2.6667)" fill="none" stroke="#4a2f17" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 10.5v3M5.5 10v4M8.5 10v4M11.5 10v4"/></g>
-<circle cx="1779.0" cy="1682.0" r="19" fill="#23a455"/><path d="M1769.0 1683.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1815.0" y="1692.0" font-size="27" font-weight="500" fill="#1f2937">State of charge</text>
-<rect x="33" y="1768" width="2294" height="250" rx="18" fill="#fff" stroke="#5c3a1d" stroke-width="3.5"/>
-<text x="69" y="1828" font-size="31" font-weight="800" fill="#5c3a1d">1S Battery</text>
-<text x="69" y="1866" font-size="31" font-weight="800" fill="#5c3a1d">Connection Status</text>
-<text x="69" y="1914" font-size="25" font-weight="500" fill="#4b5563">GPIO 16, analog.</text>
-<text x="69" y="1946" font-size="25" font-weight="500" fill="#4b5563">Firmware thresholds.</text>
-<rect x="553.0" y="1796" width="566.0" height="194" rx="14" fill="#fde3e2"/>
-<rect x="553.0" y="1796" width="566.0" height="58" rx="14" fill="#e5403f"/><rect x="553.0" y="1834" width="566.0" height="20" fill="#e5403f"/>
-<text x="836.0" y="1836" text-anchor="middle" font-size="30" font-weight="800" fill="#fff">Reversed</text>
-<text x="836.0" y="1914" text-anchor="middle" font-size="44" font-weight="800" fill="#1f2937">Below 1.7 V</text>
-<text x="836.0" y="1960" text-anchor="middle" font-size="23" font-weight="500" fill="#4b5563">Battery fitted backwards (−4.2 to −2.5 V)</text>
-<rect x="1139.0" y="1796" width="566.0" height="194" rx="14" fill="#fff5d1"/>
-<rect x="1139.0" y="1796" width="566.0" height="58" rx="14" fill="#f5c518"/><rect x="1139.0" y="1834" width="566.0" height="20" fill="#f5c518"/>
-<text x="1422.0" y="1836" text-anchor="middle" font-size="30" font-weight="800" fill="#4a2f12">No battery</text>
-<text x="1422.0" y="1914" text-anchor="middle" font-size="44" font-weight="800" fill="#1f2937">1.7 – 2.3 V</text>
-<text x="1422.0" y="1960" text-anchor="middle" font-size="23" font-weight="500" fill="#4b5563">Nothing connected</text>
-<rect x="1725.0" y="1796" width="566.0" height="194" rx="14" fill="#e1f4e7"/>
-<rect x="1725.0" y="1796" width="566.0" height="58" rx="14" fill="#23a455"/><rect x="1725.0" y="1834" width="566.0" height="20" fill="#23a455"/>
-<text x="2008.0" y="1836" text-anchor="middle" font-size="30" font-weight="800" fill="#fff">Connected</text>
-<text x="2008.0" y="1914" text-anchor="middle" font-size="44" font-weight="800" fill="#1f2937">Above 2.3 V</text>
-<text x="2008.0" y="1960" text-anchor="middle" font-size="23" font-weight="500" fill="#4b5563">Battery the right way round (2.5 to 4.2 V)</text>
-<line x1="33" y1="2048" x2="2327" y2="2048" stroke="#9fb6c9" stroke-width="3"/>
-<rect x="60" y="2094" width="44" height="44" rx="10" fill="#2280d6"/>
-<text x="122" y="2126" font-size="29" font-weight="800" fill="#1f2937">Charger</text>
-<text x="122" y="2166" font-size="24" font-weight="500" fill="#4b5563">Layer 1. Protects the cell while it charges and</text>
-<text x="122" y="2197" font-size="24" font-weight="500" fill="#4b5563">discharges. Set up over I²C.</text>
-<rect x="830" y="2094" width="44" height="44" rx="10" fill="#e5403f"/>
-<text x="892" y="2126" font-size="29" font-weight="800" fill="#1f2937">Hardware</text>
-<text x="892" y="2166" font-size="24" font-weight="500" fill="#4b5563">Layer 2. An independent lockout that acts without</text>
-<text x="892" y="2197" font-size="24" font-weight="500" fill="#4b5563">firmware.</text>
-<rect x="1600" y="2094" width="44" height="44" rx="10" fill="#23a455"/>
-<text x="1662" y="2126" font-size="29" font-weight="800" fill="#1f2937">Monitored</text>
-<text x="1662" y="2166" font-size="24" font-weight="500" fill="#4b5563">Layer 3. Your firmware reads these and can lock</text>
-<text x="1662" y="2197" font-size="24" font-weight="500" fill="#4b5563">out the battery itself (GPIO 21 low).</text>
-<text x="60" y="2271" font-size="25" font-weight="700" fill="#1f2937">Monitored by:</text>
-<g transform="translate(250.0 2237.0) scale(2.0833)" fill="none" stroke="#4a2f17" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><path d="M13 2 4.5 13.5H11L10 22l9.5-12H13z" stroke-linejoin="round"/></g>
-<text x="310.0" y="2271" font-size="25" font-weight="700" fill="#4a2f17">Charger</text>
-<text x="419.0" y="2271" font-size="23" font-weight="500" fill="#4b5563">BQ25188 over I²C</text>
-<g transform="translate(657.1 2237.0) scale(2.0833)" fill="none" stroke="#4a2f17" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 10.5v3M5.5 10v4M8.5 10v4M11.5 10v4"/></g>
-<text x="717.1" y="2271" font-size="25" font-weight="700" fill="#4a2f17">Fuel gauge</text>
-<text x="860.6" y="2271" font-size="23" font-weight="500" fill="#4b5563">MAX17260 over I²C</text>
-<g transform="translate(1118.5 2237.0) scale(2.0833)" fill="none" stroke="#4a2f17" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><path d="M2 12c2.2-7 4.8-7 7 0s4.8 7 7 0 4.8-7 6-3"/></g>
-<text x="1178.5" y="2271" font-size="25" font-weight="700" fill="#4a2f17">ADC</text>
-<text x="1243.8" y="2271" font-size="23" font-weight="500" fill="#4b5563">GPIO 16 analog input</text>
-<g transform="translate(1515.5 2237.0) scale(2.0833)" fill="none" stroke="#4a2f17" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><rect x="6" y="6" width="12" height="12" rx="1.5"/><path d="M9 6V3M12 6V3M15 6V3M9 21v-3M12 21v-3M15 21v-3M6 9H3M6 12H3M6 15H3M21 9h-3M21 12h-3M21 15h-3"/></g>
-<text x="1575.5" y="2271" font-size="25" font-weight="700" fill="#4a2f17">GPIO</text>
-<text x="1646.7" y="2271" font-size="23" font-weight="500" fill="#4b5563">GPIO 21 lockout, GPIO 26 interrupt</text>
-<svg x="2112.8" y="2201.0" width="214.2" height="150.0" viewBox="173.498 185.248 644.244 451.246" preserveAspectRatio="xMidYMid meet" overflow="hidden" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd">
+<rect x="519.0" y="272" width="1200.0" height="46" rx="12" fill="#fff" stroke="#5c3a1d" stroke-width="3"/>
+<text x="1119.0" y="305" text-anchor="middle" font-size="27" font-weight="800" fill="#5c3a1d" letter-spacing="4">DOUBLE HARDWARE SAFETY</text>
+<rect x="1735.0" y="272" width="592.0" height="46" rx="12" fill="#fff" stroke="#5c3a1d" stroke-width="3"/>
+<text x="2031.0" y="305" text-anchor="middle" font-size="27" font-weight="800" fill="#5c3a1d" letter-spacing="4">ACTIVE MONITORING</text>
+<rect x="33" y="332" width="470" height="120" rx="14" fill="#5c3a1d"/>
+<text x="268" y="404" text-anchor="middle" font-size="34" font-weight="800" fill="#fff">PROTECTION</text>
+<rect x="519.0" y="332" width="592.0" height="120" rx="14" fill="#2280d6"/>
+<text x="815.0" y="388" text-anchor="middle" font-size="36" font-weight="800" fill="#fff" letter-spacing="2">CHARGER</text>
+<text x="815.0" y="426" text-anchor="middle" font-size="24" font-weight="500" fill="#fff" opacity=".92">BQ25188</text>
+<rect x="1127.0" y="332" width="592.0" height="120" rx="14" fill="#e5403f"/>
+<text x="1423.0" y="388" text-anchor="middle" font-size="36" font-weight="800" fill="#fff" letter-spacing="2">HARDWARE</text>
+<text x="1423.0" y="426" text-anchor="middle" font-size="24" font-weight="500" fill="#fff" opacity=".92">Lockout, diodes, TVS</text>
+<rect x="1735.0" y="332" width="592.0" height="120" rx="14" fill="#23a455"/>
+<text x="2031.0" y="388" text-anchor="middle" font-size="36" font-weight="800" fill="#fff" letter-spacing="2">MONITORED</text>
+<text x="2031.0" y="426" text-anchor="middle" font-size="24" font-weight="500" fill="#fff" opacity=".92">Firmware reads and reacts</text>
+<rect x="33" y="464" width="470" height="100" rx="12" fill="#f5efe8"/>
+<rect x="33" y="464" width="8" height="100" rx="4" fill="#5c3a1d"/>
+<text x="67" y="524.0" font-size="29" font-weight="700" fill="#4a2f17">Battery undervoltage</text>
+<rect x="519.0" y="464" width="592.0" height="100" rx="12" fill="#e2eefa"/>
+<circle cx="563.0" cy="514.0" r="19" fill="#2280d6"/><path d="M553.0 515.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="599.0" y="524.0" font-size="27" font-weight="500" fill="#1f2937">Discharge cut-off</text>
+<rect x="1127.0" y="464" width="592.0" height="100" rx="12" fill="#fde3e2"/>
+<circle cx="1171.0" cy="514.0" r="19" fill="#e5403f"/><path d="M1161.0 515.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1207.0" y="524.0" font-size="27" font-weight="500" fill="#1f2937">Lockout ≈2.6 V</text>
+<rect x="1735.0" y="464" width="592.0" height="100" rx="12" fill="#e1f4e7"/>
+<g transform="translate(2245.0 482.0) scale(2.6667)" fill="none" stroke="#4a2f17" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 10.5v3M5.5 10v4M8.5 10v4M11.5 10v4"/></g>
+<circle cx="1779.0" cy="514.0" r="19" fill="#23a455"/><path d="M1769.0 515.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1815.0" y="524.0" font-size="27" font-weight="500" fill="#1f2937">Cell voltage</text>
+<rect x="33" y="576" width="214" height="212" rx="12" fill="#ebe1d6"/>
+<rect x="33" y="576" width="8" height="212" rx="4" fill="#5c3a1d"/>
+<text x="59" y="692.0" font-size="27" font-weight="700" fill="#4a2f17">Overvoltage</text>
+<rect x="255" y="576" width="248" height="100" rx="12" fill="#f5efe8"/>
+<text x="277" y="635.0" font-size="24" font-weight="600" fill="#4a2f17">Battery</text>
+<rect x="255" y="688" width="248" height="100" rx="12" fill="#f5efe8"/>
+<text x="277" y="747.0" font-size="24" font-weight="600" fill="#4a2f17">Input: VIN, USB</text>
+<rect x="519.0" y="576" width="592.0" height="100" rx="12" fill="#e2eefa"/>
+<circle cx="563.0" cy="626.0" r="19" fill="#2280d6"/><path d="M553.0 627.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="599.0" y="636.0" font-size="27" font-weight="500" fill="#1f2937">Charge voltage limit</text>
+<rect x="1127.0" y="576" width="592.0" height="100" rx="12" fill="#fde3e2"/>
+<circle cx="1171.0" cy="626.0" r="19" fill="#e5403f"/><path d="M1161.0 627.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1207.0" y="636.0" font-size="27" font-weight="500" fill="#1f2937">Lockout ≈4.6 V</text>
+<rect x="1735.0" y="576" width="592.0" height="100" rx="12" fill="#e1f4e7"/>
+<g transform="translate(2245.0 594.0) scale(2.6667)" fill="none" stroke="#4a2f17" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 10.5v3M5.5 10v4M8.5 10v4M11.5 10v4"/></g>
+<circle cx="1779.0" cy="626.0" r="19" fill="#23a455"/><path d="M1769.0 627.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1815.0" y="636.0" font-size="27" font-weight="500" fill="#1f2937">Cell voltage</text>
+<rect x="519.0" y="688" width="592.0" height="100" rx="12" fill="#e2eefa"/>
+<circle cx="563.0" cy="738.0" r="19" fill="#2280d6"/><path d="M553.0 739.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="599.0" y="748.0" font-size="27" font-weight="500" fill="#1f2937">Input OVP, 18 V tolerant</text>
+<rect x="1127.0" y="688" width="592.0" height="100" rx="12" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="2" stroke-dasharray="8 7"/>
+<line x1="1405.0" y1="738.0" x2="1441.0" y2="738.0" stroke="#c4cbd6" stroke-width="4" stroke-linecap="round"/>
+<rect x="1735.0" y="688" width="592.0" height="100" rx="12" fill="#e1f4e7"/>
+<g transform="translate(2245.0 706.0) scale(2.6667)" fill="none" stroke="#4a2f17" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><path d="M13 2 4.5 13.5H11L10 22l9.5-12H13z" stroke-linejoin="round"/></g>
+<circle cx="1779.0" cy="738.0" r="19" fill="#23a455"/><path d="M1769.0 739.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1815.0" y="748.0" font-size="27" font-weight="500" fill="#1f2937">Input status</text>
+<rect x="33" y="800" width="214" height="324" rx="12" fill="#ebe1d6"/>
+<rect x="33" y="800" width="8" height="324" rx="4" fill="#5c3a1d"/>
+<text x="59" y="972.0" font-size="27" font-weight="700" fill="#4a2f17">Temperature</text>
+<rect x="255" y="800" width="248" height="100" rx="12" fill="#f5efe8"/>
+<text x="277" y="859.0" font-size="24" font-weight="600" fill="#4a2f17">Over-temperature</text>
+<rect x="255" y="912" width="248" height="100" rx="12" fill="#f5efe8"/>
+<text x="277" y="971.0" font-size="24" font-weight="600" fill="#4a2f17">Under-temperature</text>
+<rect x="255" y="1024" width="248" height="100" rx="12" fill="#f5efe8"/>
+<text x="277" y="1067.5" font-size="24" font-weight="600" fill="#4a2f17">Chip</text>
+<text x="277" y="1098.5" font-size="24" font-weight="600" fill="#4a2f17">temperature</text>
+<rect x="519.0" y="800" width="592.0" height="100" rx="12" fill="#e2eefa"/>
+<circle cx="563.0" cy="850.0" r="19" fill="#2280d6"/><path d="M553.0 851.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="599.0" y="860.0" font-size="27" font-weight="500" fill="#1f2937">Charging slowed or paused</text>
+<rect x="1127.0" y="800" width="592.0" height="100" rx="12" fill="#fde3e2"/>
+<circle cx="1171.0" cy="850.0" r="19" fill="#e5403f"/><path d="M1161.0 851.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1207.0" y="860.0" font-size="27" font-weight="500" fill="#1f2937">Lockout (100k NTC)</text>
+<rect x="1735.0" y="800" width="592.0" height="100" rx="12" fill="#e1f4e7"/>
+<g transform="translate(2245.0 818.0) scale(2.6667)" fill="none" stroke="#4a2f17" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><path d="M13 2 4.5 13.5H11L10 22l9.5-12H13z" stroke-linejoin="round"/></g>
+<circle cx="1779.0" cy="850.0" r="19" fill="#23a455"/><path d="M1769.0 851.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1815.0" y="860.0" font-size="27" font-weight="500" fill="#1f2937">NTC fault</text>
+<rect x="519.0" y="912" width="592.0" height="100" rx="12" fill="#e2eefa"/>
+<circle cx="563.0" cy="962.0" r="19" fill="#2280d6"/><path d="M553.0 963.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="599.0" y="972.0" font-size="27" font-weight="500" fill="#1f2937">Charging paused</text>
+<rect x="1127.0" y="912" width="592.0" height="100" rx="12" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="2" stroke-dasharray="8 7"/>
+<line x1="1405.0" y1="962.0" x2="1441.0" y2="962.0" stroke="#c4cbd6" stroke-width="4" stroke-linecap="round"/>
+<rect x="1735.0" y="912" width="592.0" height="100" rx="12" fill="#e1f4e7"/>
+<g transform="translate(2245.0 930.0) scale(2.6667)" fill="none" stroke="#4a2f17" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><path d="M13 2 4.5 13.5H11L10 22l9.5-12H13z" stroke-linejoin="round"/></g>
+<circle cx="1779.0" cy="962.0" r="19" fill="#23a455"/><path d="M1769.0 963.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1815.0" y="972.0" font-size="27" font-weight="500" fill="#1f2937">NTC fault</text>
+<rect x="519.0" y="1024" width="592.0" height="100" rx="12" fill="#e2eefa"/>
+<circle cx="563.0" cy="1074.0" r="19" fill="#2280d6"/><path d="M553.0 1075.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="599.0" y="1084.0" font-size="27" font-weight="500" fill="#1f2937">Throttles 60–100 °C, off at 150 °C</text>
+<rect x="1127.0" y="1024" width="592.0" height="100" rx="12" fill="#fde3e2"/>
+<circle cx="1171.0" cy="1074.0" r="19" fill="#e5403f"/><path d="M1161.0 1075.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1207.0" y="1084.0" font-size="27" font-weight="500" fill="#1f2937">Regulator thermal shutdown</text>
+<rect x="1735.0" y="1024" width="592.0" height="100" rx="12" fill="#e1f4e7"/>
+<g transform="translate(2245.0 1042.0) scale(2.6667)" fill="none" stroke="#4a2f17" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><path d="M13 2 4.5 13.5H11L10 22l9.5-12H13z" stroke-linejoin="round"/></g>
+<circle cx="1779.0" cy="1074.0" r="19" fill="#23a455"/><path d="M1769.0 1075.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1815.0" y="1084.0" font-size="27" font-weight="500" fill="#1f2937">Charger status</text>
+<rect x="33" y="1136" width="214" height="324" rx="12" fill="#ebe1d6"/>
+<rect x="33" y="1136" width="8" height="324" rx="4" fill="#5c3a1d"/>
+<text x="59" y="1291.0" font-size="27" font-weight="700" fill="#4a2f17">Overcurrent &amp;</text>
+<text x="59" y="1325.0" font-size="27" font-weight="700" fill="#4a2f17">short</text>
+<rect x="255" y="1136" width="248" height="100" rx="12" fill="#f5efe8"/>
+<text x="277" y="1179.5" font-size="24" font-weight="600" fill="#4a2f17">Battery</text>
+<text x="277" y="1210.5" font-size="24" font-weight="600" fill="#4a2f17">discharge</text>
+<rect x="255" y="1248" width="248" height="100" rx="12" fill="#f5efe8"/>
+<text x="277" y="1291.5" font-size="24" font-weight="600" fill="#4a2f17">System rail</text>
+<text x="277" y="1322.5" font-size="24" font-weight="600" fill="#4a2f17">short</text>
+<rect x="255" y="1360" width="248" height="100" rx="12" fill="#f5efe8"/>
+<text x="277" y="1403.5" font-size="24" font-weight="600" fill="#4a2f17">3.3 V output</text>
+<text x="277" y="1434.5" font-size="24" font-weight="600" fill="#4a2f17">short</text>
+<rect x="519.0" y="1136" width="592.0" height="100" rx="12" fill="#e2eefa"/>
+<circle cx="563.0" cy="1186.0" r="19" fill="#2280d6"/><path d="M553.0 1187.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="599.0" y="1196.0" font-size="27" font-weight="500" fill="#1f2937">0.5–3 A limit, then latches off</text>
+<rect x="1127.0" y="1136" width="592.0" height="100" rx="12" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="2" stroke-dasharray="8 7"/>
+<line x1="1405.0" y1="1186.0" x2="1441.0" y2="1186.0" stroke="#c4cbd6" stroke-width="4" stroke-linecap="round"/>
+<rect x="1735.0" y="1136" width="592.0" height="100" rx="12" fill="#e1f4e7"/>
+<g transform="translate(2245.0 1154.0) scale(2.6667)" fill="none" stroke="#4a2f17" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><path d="M13 2 4.5 13.5H11L10 22l9.5-12H13z" stroke-linejoin="round"/></g>
+<g transform="translate(2169.0 1154.0) scale(2.6667)" fill="none" stroke="#4a2f17" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 10.5v3M5.5 10v4M8.5 10v4M11.5 10v4"/></g>
+<circle cx="1779.0" cy="1186.0" r="19" fill="#23a455"/><path d="M1769.0 1187.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1815.0" y="1196.0" font-size="27" font-weight="500" fill="#1f2937">Current, fault flag</text>
+<rect x="519.0" y="1248" width="592.0" height="100" rx="12" fill="#e2eefa"/>
+<circle cx="563.0" cy="1298.0" r="19" fill="#2280d6"/><path d="M553.0 1299.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="599.0" y="1308.0" font-size="27" font-weight="500" fill="#1f2937">Retries, then disconnects</text>
+<rect x="1127.0" y="1248" width="592.0" height="100" rx="12" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="2" stroke-dasharray="8 7"/>
+<line x1="1405.0" y1="1298.0" x2="1441.0" y2="1298.0" stroke="#c4cbd6" stroke-width="4" stroke-linecap="round"/>
+<rect x="1735.0" y="1248" width="592.0" height="100" rx="12" fill="#e1f4e7"/>
+<g transform="translate(2245.0 1266.0) scale(2.6667)" fill="none" stroke="#4a2f17" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><path d="M13 2 4.5 13.5H11L10 22l9.5-12H13z" stroke-linejoin="round"/></g>
+<circle cx="1779.0" cy="1298.0" r="19" fill="#23a455"/><path d="M1769.0 1299.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1815.0" y="1308.0" font-size="27" font-weight="500" fill="#1f2937">Fault flag</text>
+<rect x="519.0" y="1360" width="592.0" height="100" rx="12" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="2" stroke-dasharray="8 7"/>
+<line x1="797.0" y1="1410.0" x2="833.0" y2="1410.0" stroke="#c4cbd6" stroke-width="4" stroke-linecap="round"/>
+<rect x="1127.0" y="1360" width="592.0" height="100" rx="12" fill="#fde3e2"/>
+<circle cx="1171.0" cy="1410.0" r="19" fill="#e5403f"/><path d="M1161.0 1411.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1207.0" y="1420.0" font-size="27" font-weight="500" fill="#1f2937">≈3 A current limit</text>
+<rect x="1735.0" y="1360" width="592.0" height="100" rx="12" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="2" stroke-dasharray="8 7"/>
+<line x1="2013.0" y1="1410.0" x2="2049.0" y2="1410.0" stroke="#c4cbd6" stroke-width="4" stroke-linecap="round"/>
+<rect x="33" y="1472" width="214" height="212" rx="12" fill="#ebe1d6"/>
+<rect x="33" y="1472" width="8" height="212" rx="4" fill="#5c3a1d"/>
+<text x="59" y="1571.0" font-size="27" font-weight="700" fill="#4a2f17">Reverse</text>
+<text x="59" y="1605.0" font-size="27" font-weight="700" fill="#4a2f17">polarity</text>
+<rect x="255" y="1472" width="248" height="100" rx="12" fill="#f5efe8"/>
+<text x="277" y="1531.0" font-size="24" font-weight="600" fill="#4a2f17">Input: VIN, USB</text>
+<rect x="255" y="1584" width="248" height="100" rx="12" fill="#f5efe8"/>
+<text x="277" y="1643.0" font-size="24" font-weight="600" fill="#4a2f17">Battery: JST/B+</text>
+<rect x="519.0" y="1472" width="592.0" height="100" rx="12" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="2" stroke-dasharray="8 7"/>
+<line x1="797.0" y1="1522.0" x2="833.0" y2="1522.0" stroke="#c4cbd6" stroke-width="4" stroke-linecap="round"/>
+<rect x="1127.0" y="1472" width="592.0" height="100" rx="12" fill="#fde3e2"/>
+<circle cx="1171.0" cy="1522.0" r="19" fill="#e5403f"/><path d="M1161.0 1523.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1207.0" y="1532.0" font-size="27" font-weight="500" fill="#1f2937">Schottky diodes</text>
+<rect x="1735.0" y="1472" width="592.0" height="100" rx="12" fill="#e1f4e7"/>
+<g transform="translate(2245.0 1490.0) scale(2.6667)" fill="none" stroke="#4a2f17" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><path d="M13 2 4.5 13.5H11L10 22l9.5-12H13z" stroke-linejoin="round"/></g>
+<circle cx="1779.0" cy="1522.0" r="19" fill="#23a455"/><path d="M1769.0 1523.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1815.0" y="1532.0" font-size="27" font-weight="500" fill="#1f2937">Power good</text>
+<rect x="519.0" y="1584" width="592.0" height="100" rx="12" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="2" stroke-dasharray="8 7"/>
+<line x1="797.0" y1="1634.0" x2="833.0" y2="1634.0" stroke="#c4cbd6" stroke-width="4" stroke-linecap="round"/>
+<rect x="1127.0" y="1584" width="592.0" height="100" rx="12" fill="#fde3e2"/>
+<circle cx="1171.0" cy="1634.0" r="19" fill="#e5403f"/><path d="M1161.0 1635.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1207.0" y="1644.0" font-size="27" font-weight="500" fill="#1f2937">MOSFET stage</text>
+<rect x="1735.0" y="1584" width="592.0" height="100" rx="12" fill="#e1f4e7"/>
+<g transform="translate(2245.0 1602.0) scale(2.6667)" fill="none" stroke="#4a2f17" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><path d="M2 12c2.2-7 4.8-7 7 0s4.8 7 7 0 4.8-7 6-3"/></g>
+<circle cx="1779.0" cy="1634.0" r="19" fill="#23a455"/><path d="M1769.0 1635.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1815.0" y="1644.0" font-size="27" font-weight="500" fill="#1f2937">Connection status</text>
+<rect x="33" y="1696" width="470" height="100" rx="12" fill="#f5efe8"/>
+<rect x="33" y="1696" width="8" height="100" rx="4" fill="#5c3a1d"/>
+<text x="67" y="1756.0" font-size="29" font-weight="700" fill="#4a2f17">ESD</text>
+<rect x="519.0" y="1696" width="592.0" height="100" rx="12" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="2" stroke-dasharray="8 7"/>
+<line x1="797.0" y1="1746.0" x2="833.0" y2="1746.0" stroke="#c4cbd6" stroke-width="4" stroke-linecap="round"/>
+<rect x="1127.0" y="1696" width="592.0" height="100" rx="12" fill="#fde3e2"/>
+<circle cx="1171.0" cy="1746.0" r="19" fill="#e5403f"/><path d="M1161.0 1747.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1207.0" y="1756.0" font-size="27" font-weight="500" fill="#1f2937">TVS on power and USB</text>
+<rect x="1735.0" y="1696" width="592.0" height="100" rx="12" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="2" stroke-dasharray="8 7"/>
+<line x1="2013.0" y1="1746.0" x2="2049.0" y2="1746.0" stroke="#c4cbd6" stroke-width="4" stroke-linecap="round"/>
+<rect x="33" y="1808" width="470" height="100" rx="12" fill="#f5efe8"/>
+<rect x="33" y="1808" width="8" height="100" rx="4" fill="#5c3a1d"/>
+<text x="67" y="1868.0" font-size="29" font-weight="700" fill="#4a2f17">Charge control</text>
+<rect x="519.0" y="1808" width="592.0" height="100" rx="12" fill="#e2eefa"/>
+<circle cx="563.0" cy="1858.0" r="19" fill="#2280d6"/><path d="M553.0 1859.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="599.0" y="1868.0" font-size="27" font-weight="500" fill="#1f2937">Current, termination, timer</text>
+<rect x="1127.0" y="1808" width="592.0" height="100" rx="12" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="2" stroke-dasharray="8 7"/>
+<line x1="1405.0" y1="1858.0" x2="1441.0" y2="1858.0" stroke="#c4cbd6" stroke-width="4" stroke-linecap="round"/>
+<rect x="1735.0" y="1808" width="592.0" height="100" rx="12" fill="#e1f4e7"/>
+<g transform="translate(2245.0 1826.0) scale(2.6667)" fill="none" stroke="#4a2f17" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><rect x="6" y="6" width="12" height="12" rx="1.5"/><path d="M9 6V3M12 6V3M15 6V3M9 21v-3M12 21v-3M15 21v-3M6 9H3M6 12H3M6 15H3M21 9h-3M21 12h-3M21 15h-3"/></g>
+<g transform="translate(2169.0 1826.0) scale(2.6667)" fill="none" stroke="#4a2f17" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><path d="M13 2 4.5 13.5H11L10 22l9.5-12H13z" stroke-linejoin="round"/></g>
+<circle cx="1779.0" cy="1858.0" r="19" fill="#23a455"/><path d="M1769.0 1859.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1815.0" y="1868.0" font-size="27" font-weight="500" fill="#1f2937">Status, interrupt</text>
+<rect x="33" y="1920" width="470" height="100" rx="12" fill="#f5efe8"/>
+<rect x="33" y="1920" width="8" height="100" rx="4" fill="#5c3a1d"/>
+<text x="67" y="1980.0" font-size="29" font-weight="700" fill="#4a2f17">Storage / lockout</text>
+<rect x="519.0" y="1920" width="592.0" height="100" rx="12" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="2" stroke-dasharray="8 7"/>
+<line x1="797.0" y1="1970.0" x2="833.0" y2="1970.0" stroke="#c4cbd6" stroke-width="4" stroke-linecap="round"/>
+<rect x="1127.0" y="1920" width="592.0" height="100" rx="12" fill="#fde3e2"/>
+<circle cx="1171.0" cy="1970.0" r="19" fill="#e5403f"/><path d="M1161.0 1971.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1207.0" y="1980.0" font-size="27" font-weight="500" fill="#1f2937">Off until GPIO 21 high</text>
+<rect x="1735.0" y="1920" width="592.0" height="100" rx="12" fill="#e1f4e7"/>
+<g transform="translate(2245.0 1938.0) scale(2.6667)" fill="none" stroke="#4a2f17" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><rect x="6" y="6" width="12" height="12" rx="1.5"/><path d="M9 6V3M12 6V3M15 6V3M9 21v-3M12 21v-3M15 21v-3M6 9H3M6 12H3M6 15H3M21 9h-3M21 12h-3M21 15h-3"/></g>
+<circle cx="1779.0" cy="1970.0" r="19" fill="#23a455"/><path d="M1769.0 1971.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1815.0" y="1980.0" font-size="27" font-weight="500" fill="#1f2937">GPIO 21 low locks out</text>
+<rect x="33" y="2032" width="470" height="100" rx="12" fill="#f5efe8"/>
+<rect x="33" y="2032" width="8" height="100" rx="4" fill="#5c3a1d"/>
+<text x="67" y="2092.0" font-size="29" font-weight="700" fill="#4a2f17">State of charge</text>
+<rect x="519.0" y="2032" width="592.0" height="100" rx="12" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="2" stroke-dasharray="8 7"/>
+<line x1="797.0" y1="2082.0" x2="833.0" y2="2082.0" stroke="#c4cbd6" stroke-width="4" stroke-linecap="round"/>
+<rect x="1127.0" y="2032" width="592.0" height="100" rx="12" fill="#f7f8fa" stroke="#e3e7ee" stroke-width="2" stroke-dasharray="8 7"/>
+<line x1="1405.0" y1="2082.0" x2="1441.0" y2="2082.0" stroke="#c4cbd6" stroke-width="4" stroke-linecap="round"/>
+<rect x="1735.0" y="2032" width="592.0" height="100" rx="12" fill="#e1f4e7"/>
+<g transform="translate(2245.0 2050.0) scale(2.6667)" fill="none" stroke="#4a2f17" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 10.5v3M5.5 10v4M8.5 10v4M11.5 10v4"/></g>
+<circle cx="1779.0" cy="2082.0" r="19" fill="#23a455"/><path d="M1769.0 2083.0 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1815.0" y="2092.0" font-size="27" font-weight="500" fill="#1f2937">State of charge</text>
+<rect x="33" y="2168" width="2294" height="250" rx="18" fill="#fff" stroke="#5c3a1d" stroke-width="3.5"/>
+<text x="69" y="2228" font-size="31" font-weight="800" fill="#5c3a1d">1S Battery</text>
+<text x="69" y="2266" font-size="31" font-weight="800" fill="#5c3a1d">Connection Status</text>
+<text x="69" y="2314" font-size="25" font-weight="500" fill="#4b5563">GPIO 16, analog.</text>
+<text x="69" y="2346" font-size="25" font-weight="500" fill="#4b5563">Firmware thresholds.</text>
+<rect x="553.0" y="2196" width="566.0" height="194" rx="14" fill="#fde3e2"/>
+<rect x="553.0" y="2196" width="566.0" height="58" rx="14" fill="#e5403f"/><rect x="553.0" y="2234" width="566.0" height="20" fill="#e5403f"/>
+<text x="836.0" y="2236" text-anchor="middle" font-size="30" font-weight="800" fill="#fff">Reversed</text>
+<text x="836.0" y="2314" text-anchor="middle" font-size="44" font-weight="800" fill="#1f2937">Below 1.7 V</text>
+<text x="836.0" y="2360" text-anchor="middle" font-size="23" font-weight="500" fill="#4b5563">Battery backwards</text>
+<rect x="1139.0" y="2196" width="566.0" height="194" rx="14" fill="#fff5d1"/>
+<rect x="1139.0" y="2196" width="566.0" height="58" rx="14" fill="#f5c518"/><rect x="1139.0" y="2234" width="566.0" height="20" fill="#f5c518"/>
+<text x="1422.0" y="2236" text-anchor="middle" font-size="30" font-weight="800" fill="#4a2f12">No battery</text>
+<text x="1422.0" y="2314" text-anchor="middle" font-size="44" font-weight="800" fill="#1f2937">1.7 – 2.3 V</text>
+<text x="1422.0" y="2360" text-anchor="middle" font-size="23" font-weight="500" fill="#4b5563">Nothing connected</text>
+<rect x="1725.0" y="2196" width="566.0" height="194" rx="14" fill="#e1f4e7"/>
+<rect x="1725.0" y="2196" width="566.0" height="58" rx="14" fill="#23a455"/><rect x="1725.0" y="2234" width="566.0" height="20" fill="#23a455"/>
+<text x="2008.0" y="2236" text-anchor="middle" font-size="30" font-weight="800" fill="#fff">Connected</text>
+<text x="2008.0" y="2314" text-anchor="middle" font-size="44" font-weight="800" fill="#1f2937">Above 2.3 V</text>
+<text x="2008.0" y="2360" text-anchor="middle" font-size="23" font-weight="500" fill="#4b5563">Battery fitted</text>
+<line x1="33" y1="2448" x2="2327" y2="2448" stroke="#9fb6c9" stroke-width="3"/>
+<rect x="60" y="2494" width="44" height="44" rx="10" fill="#2280d6"/>
+<text x="122" y="2526" font-size="29" font-weight="800" fill="#1f2937">Charger</text>
+<text x="122" y="2566" font-size="24" font-weight="500" fill="#4b5563">Hardware safety 1. Guards charge and discharge.</text>
+<rect x="830" y="2494" width="44" height="44" rx="10" fill="#e5403f"/>
+<text x="892" y="2526" font-size="29" font-weight="800" fill="#1f2937">Hardware</text>
+<text x="892" y="2566" font-size="24" font-weight="500" fill="#4b5563">Hardware safety 2. Independent lockout, blocks</text>
+<text x="892" y="2597" font-size="24" font-weight="500" fill="#4b5563">charge and discharge.</text>
+<rect x="1600" y="2494" width="44" height="44" rx="10" fill="#23a455"/>
+<text x="1662" y="2526" font-size="29" font-weight="800" fill="#1f2937">Monitored</text>
+<text x="1662" y="2566" font-size="24" font-weight="500" fill="#4b5563">Active monitoring. Firmware can lock out the</text>
+<text x="1662" y="2597" font-size="24" font-weight="500" fill="#4b5563">battery.</text>
+<text x="60" y="2671" font-size="25" font-weight="700" fill="#1f2937">Monitored by:</text>
+<g transform="translate(250.0 2637.0) scale(2.0833)" fill="none" stroke="#4a2f17" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><path d="M13 2 4.5 13.5H11L10 22l9.5-12H13z" stroke-linejoin="round"/></g>
+<text x="310.0" y="2671" font-size="25" font-weight="700" fill="#4a2f17">Charger</text>
+<text x="419.0" y="2671" font-size="23" font-weight="500" fill="#4b5563">BQ25188</text>
+<g transform="translate(562.7 2637.0) scale(2.0833)" fill="none" stroke="#4a2f17" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 10.5v3M5.5 10v4M8.5 10v4M11.5 10v4"/></g>
+<text x="622.7" y="2671" font-size="25" font-weight="700" fill="#4a2f17">Fuel gauge</text>
+<text x="766.3" y="2671" font-size="23" font-weight="500" fill="#4b5563">MAX17260</text>
+<g transform="translate(929.9 2637.0) scale(2.0833)" fill="none" stroke="#4a2f17" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><path d="M2 12c2.2-7 4.8-7 7 0s4.8 7 7 0 4.8-7 6-3"/></g>
+<text x="989.9" y="2671" font-size="25" font-weight="700" fill="#4a2f17">ADC</text>
+<text x="1055.1" y="2671" font-size="23" font-weight="500" fill="#4b5563">GPIO 16</text>
+<g transform="translate(1185.1 2637.0) scale(2.0833)" fill="none" stroke="#4a2f17" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round" color="#4a2f17"><rect x="6" y="6" width="12" height="12" rx="1.5"/><path d="M9 6V3M12 6V3M15 6V3M9 21v-3M12 21v-3M15 21v-3M6 9H3M6 12H3M6 15H3M21 9h-3M21 12h-3M21 15h-3"/></g>
+<text x="1245.1" y="2671" font-size="25" font-weight="700" fill="#4a2f17">GPIO</text>
+<text x="1316.3" y="2671" font-size="23" font-weight="500" fill="#4b5563">21 lockout, 26 interrupt</text>
+<svg x="2112.8" y="2601.0" width="214.2" height="150.0" viewBox="173.498 185.248 644.244 451.246" preserveAspectRatio="xMidYMid meet" overflow="hidden" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd">
   <defs id="sfl_defs1">
     
     <linearGradient x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,-145.04298,-145.04298,0,336.89197,400.75311)" spreadMethod="pad" id="sfl_linearGradient3">

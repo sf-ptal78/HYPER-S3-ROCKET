@@ -40,7 +40,7 @@ This page describes the hardware. The schematics, PCB layout and bill of materia
 | **Charger** | TI BQ25188 power-path charger, I²C configurable, up to 1 A charge current |
 | **Battery** | Single cell (1S) Li-ion, Li-Po or LiFePO4, up to 6 V on the battery input |
 | **3.3 V output** | TI TPS631000 buck-boost: 2 A in buck mode, 1.5 A in boost mode |
-| **Protection** | Triple Safety Vault: charger IC, battery monitoring, and a hardware lockout: load switch, TI TLV803E supervisor, TI TLV4031 and TLV4021 comparators |
+| **Protection** | Triple Safety Vault: double hardware safety (charger IC, plus a TLV803E/TLV4031/TLV4021 lockout) and active monitoring |
 | **Battery monitoring** | Analog Devices MAX17260 fuel gauge; battery connection status on GPIO 16 |
 | **Timekeeping** | SiTime SiT1532 32.768 kHz oscillator |
 | **GPIO** | 16 on the edge pins; SMD pads on the back: 5 (LOGGER, DATA) or 18 (CHARGE, MODULE) |
@@ -74,28 +74,40 @@ This page describes the hardware. The schematics, PCB layout and bill of materia
 
 - Output ripple below 20 mV, with a smooth buck-boost crossover.
 - True load disconnect in shutdown and 8 µA quiescent current.
+- Short-circuit protected: about 3 A peak current limit, thermal shutdown, output overvoltage (about 5.75 V) and input undervoltage lockout.
 - The six-layer board keeps the regulator's switching noise to a small area.
 
 ## Battery protection: the Triple Safety Vault
 
-Three layers look after the battery. The charger IC protects the cell while it charges and discharges. An independent hardware lockout switches the battery rail off on discharge faults. Your firmware reads the fuel gauge, connection status and charger status, and reacts: it can lock out the battery itself by driving GPIO 21 low (see [Battery monitoring](#battery-monitoring)).
+The Triple Safety Vault is double hardware safety plus active monitoring. The charger IC and an independent lockout protect the battery without firmware, and firmware can also lock it out with GPIO 21 (see [Battery monitoring](#battery-monitoring)).
 
 ![HYPER S3 ROCKET Triple Safety Vault](getting-started/images/Hyper_S3_Rocket_Triple_Safety_Vault.png)
 
-**Layer 1: charger IC (BQ25188).** Charge voltage and current control, input overvoltage handling, battery undervoltage protection, discharge current limiting, and charge temperature regulation from a 10k NTC (charging slows or pauses when the cell is too hot, and pauses when it is too cold).
+**Hardware safety 1: charger IC (BQ25188).**
 
-**Layer 2: hardware lockout.** A load switch on the battery rail, controlled by a supervisor and two comparators. It acts without firmware, so a crashed or misconfigured program can't leave the battery unprotected.
+- **Battery discharge overcurrent:** limit 0.5–3 A, set over I²C (default 1 A). Retries every 250 ms; after repeated faults, stays off until input power returns.
+- **System rail short circuit:** below 0.86 V. Retries, then disconnects input and battery until power is reconnected.
+- **Input overvoltage:** trips at about 18.5 V (25 V absolute maximum) and runs the board from the battery.
+- **Battery undervoltage:** discharge cut-off, set over I²C from 2.0 to 3.0 V.
+- **Charge control:** charge voltage and current regulation, termination and a safety timer (3, 6 or 12 hours).
+- **Temperature:** with the 10k NTC, less charge current below 10 °C, lower charge voltage above 45 °C, paused below 0 °C or above 60 °C. Chip thermal regulation at 60–100 °C, shutdown at 150 °C.
+
+**Hardware safety 2: hardware lockout.** A load switch controlled by a supervisor and two comparators, independent of firmware. It disconnects the battery both ways, so overvoltage and over-temperature are double-protected while charging too. Undervoltage acts on battery power only, so a flat cell can still recharge.
+
+**Fault responses, both hardware layers:**
 
 | Fault | Detected by | Response |
 | :--- | :--- | :--- |
-| Undervoltage | TI TLV803E supervisor (about 2.6 V) | Battery rail switched off |
-| Overvoltage | TI TLV4031 comparator (about 4.6 V) | Battery rail switched off |
-| Over-temperature | TI TLV4021 comparator with a 100k NTC | Battery rail switched off |
-| Overcurrent or short | BQ25188 | Current limited |
+| Undervoltage | TI TLV803E supervisor (about 2.6 V, on battery power) | Battery disconnected |
+| Overvoltage | TI TLV4031 comparator (about 4.6 V) | Battery disconnected (charge and discharge) |
+| Over-temperature | TI TLV4021 comparator with a 100k NTC | Battery disconnected (charge and discharge) |
+| Battery discharge overcurrent | BQ25188 (0.5–3 A) | Cut off, retried, then held off until input power returns |
+| System rail short | BQ25188 (below 0.86 V) | Retried, then input and battery disconnected |
+| 3.3 V output short | TPS631000 | About 3 A current limit, thermal shutdown |
 
 ### Storage mode
 
-Boards ship with the battery rail switched off, so a battery left connected isn't drained in storage. Firmware switches the rail on by driving **GPIO 21 high**, and can lock out the battery at any time by driving **GPIO 21 low**. If a fault switches the rail off, firmware switches it on again with GPIO 21 once the fault has cleared. With the battery rail off, the board still runs from USB-C or `VIN`.
+Boards ship with the battery disconnected, so it neither drains nor charges. **GPIO 21 high** connects it; **GPIO 21 low** locks it out. After a fault, set GPIO 21 high again once it clears. The board still runs from USB-C or `VIN` while the battery is disconnected.
 
 ### Input protection
 
@@ -108,7 +120,7 @@ Always use a battery in a hard case to protect it from punctures. The protection
 
 ## Battery monitoring
 
-The third layer of the Triple Safety Vault: firmware reads these and reacts, and can lock out the battery by driving GPIO 21 low.
+Active monitoring, the third layer of the Triple Safety Vault.
 
 
 - **MAX17260 fuel gauge** on the internal I²C bus (`0x36`): battery voltage, charge and discharge current through a 10 mΩ sense resistor, and state of charge.
@@ -123,6 +135,7 @@ The third layer of the Triple Safety Vault: firmware reads these and reacts, and
   Average several readings: the sense network is high impedance.
   GPIO 16 is on ADC2, which can't be read while Wi-Fi is active.
 - **Charger status and faults** from the BQ25188 over I²C, with its interrupt on GPIO 26.
+- **Fuel gauge alert:** shares the lockout line, so once firmware sets its thresholds the MAX17260 can disconnect the battery itself.
 
 ## Low power
 

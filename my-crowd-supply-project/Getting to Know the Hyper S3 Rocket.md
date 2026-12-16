@@ -4,6 +4,13 @@ HYPER S3 ROCKET is a 20 × 33.5 mm ESP32-S3 board with charging, battery protect
 
 ![HYPER S3 ROCKET functional pinout](getting-started/images/Hyper_S3_Rocket_Functional_Pinout_Diagram.png)
 
+## Applications
+
+- **Rockets and flight logging:** water and model rockets, with ±80 g motion sensing, altitude and 3D flight replay on the LOGGER.
+- **Drones and rovers:** a small flight or control computer with data logging and a 2 A buck-boost regulator, more power than most boards this size.
+- **Off-grid and solar IoT nodes:** solar charging, deep sleep and storage mode, which keeps a connected battery from draining on the shelf.
+- **Wearables and motion tracking:** VR trackers, fall alerts and body motion capture, with a protected battery.
+
 ## The four versions
 
 | Version | What it adds | Good for |
@@ -20,16 +27,26 @@ HYPER S3 ROCKET is a 20 × 33.5 mm ESP32-S3 board with charging, battery protect
 - **ESP32-S3-MINI-1-N8:** dual-core 240 MHz, Wi-Fi and Bluetooth LE, 8 MB flash.
 - **BQ25188 charger:** USB-C or a 5 V solar panel, set over I²C for Li-ion, Li-Po or LiFePO4.
 - **TPS631000 buck-boost:** 3.3 V at up to 2 A.
-- **Triple Safety Vault:** the charger IC, an independent hardware lockout that switches the battery off on undervoltage, overvoltage or over-temperature without relying on your code, and firmware monitoring that reads the battery and can lock it out by driving GPIO 21 low.
+- **Triple Safety Vault:** double hardware safety (charger IC plus an independent lockout) and active monitoring, where firmware can lock out the battery with GPIO 21.
 - **MAX17260 fuel gauge:** battery voltage, current and state of charge over I²C.
 - **1S battery connection status** on GPIO 16: connected, reversed, or missing.
 - **SiT1532 real-time clock** for accurate timestamps without a network.
-- **Two I²C buses:** one for the onboard parts, one for your sensors.
+- **Two I²C buses:** one for the onboard parts, and an external bus for your sensors with its own pull-ups. The external bus uses the ULP coprocessor's I²C pins, so your sensors can be read in low-power mode while the main cores sleep, without clashing with the onboard parts.
 - **LEDs:** front red, green and blue (plus a rear red on DATA and LOGGER).
+
+## LOGGER sensors
+
+The LOGGER adds a 10-DoF sensor array on the back of the board, on the internal I²C bus:
+
+- **ST LSM6DSV80X IMU:** 6-axis accelerometer (up to ±80 g) and gyroscope, with wake on motion.
+- **Memsic MMC5603NJ magnetometer:** 3-axis compass, read through the IMU's sensor hub.
+- **Goertek SPL07-003 barometer:** pressure and temperature, for height during flight.
+
+I²C addresses for every onboard part are in the [pin allocation diagram](getting-started/images/Hyper_S3_Rocket_Pinout_GPIO-Allocation.png).
 
 ## Storage mode
 
-Every board ships with the battery rail switched off, so a connected battery isn't drained in storage. Your firmware switches it on by setting **GPIO 21 high**. The examples show how.
+Boards ship with the battery disconnected, so it neither drains nor charges until firmware sets **GPIO 21 high**. The examples do this at start-up.
 
 ## Inputs and outputs
 

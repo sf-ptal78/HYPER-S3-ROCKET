@@ -4,7 +4,7 @@ Plug in USB Type-C or connect a solar panel, add the battery you choose, and the
 
 ## Designed to Protect Your Battery
 
-Mistakes happen: your code can crash, or a power lead can go in backwards. The charger IC protects the cell while it charges. While it discharges, two layers guard it, one of them a hardware lockout independent of your firmware, and every power input has reverse-polarity protection. The board disconnects the battery if its voltage goes too low or too high or the temperature sensor reads too hot, and it limits the current if the output is shorted or overloaded. Ships in storage mode: activate the battery rail with GPIO 21 in firmware. Examples are provided. Note: always use a hard case to help protect your battery from punctures.
+Mistakes happen: your code can crash, or a power lead can go in backwards. The charger IC protects the cell while it charges. While it discharges, two layers guard it, one of them a hardware lockout independent of your firmware, and every power input has reverse-polarity protection. The board disconnects the battery if its voltage goes too low or too high or the temperature sensor reads too hot, and it limits the current if the output is shorted or overloaded. Note: always use a hard case to help protect your battery from punctures.
 
 ## Compact & Precise
 

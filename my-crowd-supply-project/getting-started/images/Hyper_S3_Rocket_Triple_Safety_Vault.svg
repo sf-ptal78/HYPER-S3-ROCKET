@@ -15,7 +15,7 @@
 <text x="815.0" y="426" text-anchor="middle" font-size="24" font-weight="500" fill="#fff" opacity=".92">BQ25188</text>
 <rect x="1127.0" y="332" width="592.0" height="120" rx="14" fill="#e5403f"/>
 <text x="1423.0" y="388" text-anchor="middle" font-size="36" font-weight="800" fill="#fff" letter-spacing="2">HARDWARE</text>
-<text x="1423.0" y="426" text-anchor="middle" font-size="24" font-weight="500" fill="#fff" opacity=".92">Lockout, diodes, TVS</text>
+<text x="1423.0" y="426" text-anchor="middle" font-size="24" font-weight="500" fill="#fff" opacity=".92">Load switch, diodes, TVS</text>
 <rect x="1735.0" y="332" width="592.0" height="120" rx="14" fill="#23a455"/>
 <text x="2031.0" y="388" text-anchor="middle" font-size="36" font-weight="800" fill="#fff" letter-spacing="2">MONITORED</text>
 <text x="2031.0" y="426" text-anchor="middle" font-size="24" font-weight="500" fill="#fff" opacity=".92">Firmware reads and reacts</text>
@@ -234,7 +234,7 @@
 <text x="122" y="2566" font-size="24" font-weight="500" fill="#4b5563">Hardware safety 1. Guards charge and discharge.</text>
 <rect x="830" y="2494" width="44" height="44" rx="10" fill="#e5403f"/>
 <text x="892" y="2526" font-size="29" font-weight="800" fill="#1f2937">Hardware</text>
-<text x="892" y="2566" font-size="24" font-weight="500" fill="#4b5563">Hardware safety 2. Independent lockout, blocks</text>
+<text x="892" y="2566" font-size="24" font-weight="500" fill="#4b5563">Hardware safety 2. Load switch lockout, blocks</text>
 <text x="892" y="2597" font-size="24" font-weight="500" fill="#4b5563">charge and discharge.</text>
 <rect x="1600" y="2494" width="44" height="44" rx="10" fill="#23a455"/>
 <text x="1662" y="2526" font-size="29" font-weight="800" fill="#1f2937">Monitored</text>

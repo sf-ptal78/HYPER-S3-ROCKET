@@ -6,7 +6,7 @@ Boards ship in storage mode with the battery disconnected. Set **GPIO 21 high** 
 
 ## The battery rail switched itself off
 
-The hardware lockout switches the battery rail off when:
+The load switch lockout disconnects the battery when:
 
 - the battery drops to about 2.6 V (undervoltage)
 - the battery rises above about 4.6 V (overvoltage)

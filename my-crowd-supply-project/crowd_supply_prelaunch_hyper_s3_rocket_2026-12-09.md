@@ -4,7 +4,7 @@ Plug in USB Type-C or connect a solar panel, add the battery you choose, and the
 
 ## Designed to Protect Your Battery
 
-Mistakes happen: your code can crash, or a power lead can go in backwards. The charger IC and an independent hardware lockout guard the cell on charge and discharge, and your firmware can lock it out too. Every power input has reverse-polarity protection. The board disconnects the battery if its voltage goes too low or too high or the temperature sensor reads too hot, and it limits the current if the output is shorted or overloaded. Ships in storage mode: activate the battery rail with GPIO 21 in firmware. Examples are provided. Note: always use a hard case to help protect your battery from punctures.
+Mistakes happen: your code can crash, or a power lead can go in backwards. The charger IC and a load switch lockout guard the cell on charge and discharge, and your firmware can lock it out too. Every power input has reverse-polarity protection. The board disconnects the battery if its voltage goes too low or too high or the temperature sensor reads too hot, and it limits the current if the output is shorted or overloaded. Note: always use a hard case to help protect your battery from punctures.
 
 ## Compact & Precise
 
@@ -44,7 +44,7 @@ The same board goes much further. With a protected battery, solar charging and o
 
 ##### Protection
 
-- Triple Safety Vault: double hardware safety (charger IC plus an independent lockout) and active monitoring
+- Triple Safety Vault: double hardware safety (charger IC plus load switch lockout) and active monitoring
 - Overvoltage and over-temperature lockout on charge and discharge; undervoltage, overcurrent and short-circuit protection
 - Reverse-polarity protection on every power input (MOSFETs and Schottky diodes), and ESD protection on USB, `VIN`, `VOUT` and the battery input
 

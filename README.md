@@ -12,7 +12,7 @@ HYPER S3 ROCKET is an ESP32-S3 development board with charging, battery protecti
 
 It started as a flight logger for school water rockets and suits any small, battery-powered project: wearables, off-grid sensor nodes, ride and motion logging, and products of your own.
 
-- **Triple Safety Vault:** double hardware safety (charger IC plus an independent lockout) and active monitoring, where firmware can lock out the battery with GPIO 21.
+- **Triple Safety Vault:** double hardware safety (charger IC plus load switch lockout) and active monitoring, where firmware can lock out the battery with GPIO 21.
 - **Fuel gauge.** A MAX17260 reports battery voltage, current and state of charge over I²C.
 - **Battery connection status.** GPIO 16 tells your firmware whether the battery is connected correctly, reversed, or missing.
 - **Storage mode.** Boards ship with the battery disconnected, so it neither drains nor charges. Firmware connects it with GPIO 21.
@@ -93,7 +93,7 @@ Every version has castellated edges for soldering onto your own board. Pin heade
 The Triple Safety Vault is double hardware safety plus active monitoring:
 
 1. **Hardware safety 1, charger:** the BQ25188 protects the cell on charge and discharge.
-2. **Hardware safety 2, lockout:** disconnects the battery on faults, charging or discharging, without firmware.
+2. **Hardware safety 2, load switch:** disconnects the battery on faults, charging or discharging, without firmware.
 3. **Active monitoring:** firmware reads the battery and can lock it out with GPIO 21 low.
 
 <p align="center">

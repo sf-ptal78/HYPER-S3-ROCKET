@@ -79,7 +79,7 @@ This page describes the hardware. The schematics, PCB layout and bill of materia
 
 ## Battery protection: the Triple Safety Vault
 
-The Triple Safety Vault is double hardware safety plus active monitoring. The charger IC and an independent lockout protect the battery without firmware, and firmware can also lock it out with GPIO 21 (see [Battery monitoring](#battery-monitoring)).
+The Triple Safety Vault is double hardware safety plus active monitoring. The charger IC and the load switch lockout protect the battery without firmware, and firmware can also lock it out with GPIO 21 (see [Battery monitoring](#battery-monitoring)).
 
 ![HYPER S3 ROCKET Triple Safety Vault](getting-started/images/Hyper_S3_Rocket_Triple_Safety_Vault.png)
 
@@ -92,7 +92,7 @@ The Triple Safety Vault is double hardware safety plus active monitoring. The ch
 - **Charge control:** charge voltage and current regulation, termination and a safety timer (3, 6 or 12 hours).
 - **Temperature:** with the 10k NTC, less charge current below 10 °C, lower charge voltage above 45 °C, paused below 0 °C or above 60 °C. Chip thermal regulation at 60–100 °C, shutdown at 150 °C.
 
-**Hardware safety 2: hardware lockout.** A load switch controlled by a supervisor and two comparators, independent of firmware. It disconnects the battery both ways, so overvoltage and over-temperature are double-protected while charging too. Undervoltage acts on battery power only, so a flat cell can still recharge.
+**Hardware safety 2: load switch lockout.** A load switch controlled by a supervisor and two comparators, independent of firmware. It disconnects the battery both ways, so overvoltage and over-temperature are double-protected while charging too. Undervoltage acts on battery power only, so a flat cell can still recharge.
 
 **Fault responses, both hardware layers:**
 

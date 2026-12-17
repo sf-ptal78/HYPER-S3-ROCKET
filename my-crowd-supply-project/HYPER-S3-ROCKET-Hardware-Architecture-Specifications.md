@@ -77,11 +77,11 @@ This page describes the hardware. The schematics, PCB layout and bill of materia
 - Short-circuit protected: about 3 A peak current limit, thermal shutdown, output overvoltage (about 5.75 V) and input undervoltage lockout.
 - The six-layer board keeps the regulator's switching noise to a small area.
 
-## <img src="getting-started/images/Hyper_S3_Rocket_Triple_Safety_Vault_Emblem.png" alt="" height="44" align="center"> Battery protection: the Triple Safety Vault™
+## <img src="getting-started/diagrams/Triple_Safety_Vault/Hyper_S3_Rocket_Triple_Safety_Vault_Emblem.png" alt="" height="44" align="center"> Battery protection: the Triple Safety Vault™
 
 The Triple Safety Vault is double hardware safety plus active monitoring. The charger IC and the load switch lockout protect the battery without firmware, and firmware can also lock it out with GPIO 21 (see [Battery monitoring](#battery-monitoring)).
 
-![HYPER S3 ROCKET Triple Safety Vault](getting-started/images/Hyper_S3_Rocket_Triple_Safety_Vault.png)
+![HYPER S3 ROCKET Triple Safety Vault](getting-started/diagrams/Triple_Safety_Vault/Hyper_S3_Rocket_Triple_Safety_Vault.png)
 
 **Hardware safety 1: charger IC (BQ25188).**
 
@@ -187,13 +187,13 @@ Numbered guides to the parts on the front and back of each version.
 
 | CHARGE | DATA |
 | :---: | :---: |
-| ![CHARGE anatomy](getting-started/images/Hyper_S3_Rocket_CHARGE_Anatomy.png) | ![DATA anatomy](getting-started/images/Hyper_S3_Rocket_DATA_Anatomy.png) |
+| ![CHARGE anatomy](getting-started/diagrams/Anatomy/Hyper_S3_Rocket_CHARGE_Anatomy.png) | ![DATA anatomy](getting-started/diagrams/Anatomy/Hyper_S3_Rocket_DATA_Anatomy.png) |
 | **LOGGER** | **MODULE** |
-| ![LOGGER anatomy](getting-started/images/Hyper_S3_Rocket_LOGGER_Anatomy.png) | ![MODULE anatomy](getting-started/images/Hyper_S3_Rocket_MODULE_Anatomy.png) |
+| ![LOGGER anatomy](getting-started/diagrams/Anatomy/Hyper_S3_Rocket_LOGGER_Anatomy.png) | ![MODULE anatomy](getting-started/diagrams/Anatomy/Hyper_S3_Rocket_MODULE_Anatomy.png) |
 
 ## Pinout
 
-![HYPER S3 ROCKET functional pinout](getting-started/images/Hyper_S3_Rocket_Functional_Pinout_Diagram.png)
+![HYPER S3 ROCKET functional pinout](getting-started/diagrams/Pinout/Hyper_S3_Rocket_Functional_Pinout_Diagram.png)
 
 ### Edge pins
 
@@ -223,7 +223,7 @@ Numbered guides to the parts on the front and back of each version.
 
 ### GPIO allocation
 
-![HYPER S3 ROCKET GPIO allocation](getting-started/images/Hyper_S3_Rocket_Pinout_GPIO-Allocation.png)
+![HYPER S3 ROCKET GPIO allocation](getting-started/diagrams/Pinout/Hyper_S3_Rocket_Pinout_GPIO-Allocation.png)
 
 | GPIO | Function | Notes |
 | :--- | :--- | :--- |

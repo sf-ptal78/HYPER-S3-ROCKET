@@ -4,7 +4,7 @@ Plug in USB Type-C or connect a solar panel, add the battery you choose, and the
 
 ## Designed to Protect Your Battery
 
-<img src="getting-started/images/Hyper_S3_Rocket_Triple_Safety_Vault_Emblem.png" alt="Triple Safety Vault emblem" width="120">
+<img src="getting-started/diagrams/Triple_Safety_Vault/Hyper_S3_Rocket_Triple_Safety_Vault_Emblem.png" alt="Triple Safety Vault emblem" width="120">
 
 Mistakes happen: your code can crash, or a power lead can go in backwards. The charger IC and a load switch lockout guard the cell on charge and discharge, and your firmware can lock it out too. Every power input has reverse-polarity protection. The board disconnects the battery if its voltage goes too low or too high or the temperature sensor reads too hot, and it limits the current if the output is shorted or overloaded. Note: always use a hard case to help protect your battery from punctures.
 

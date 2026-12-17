@@ -21,7 +21,7 @@ It started as a flight logger for school water rockets and suits any small, batt
 Full details: [Hardware Architecture & Specifications](my-crowd-supply-project/HYPER-S3-ROCKET-Hardware-Architecture-Specifications.md)
 
 <p align="center">
-  <img src="my-crowd-supply-project/getting-started/images/Hyper-S3-Rocket-Function-Block-Diagram.png" alt="HYPER S3 ROCKET functional block diagram" width="800">
+  <img src="my-crowd-supply-project/getting-started/diagrams/Functional_Blocks/Hyper-S3-Rocket-Function-Block-Diagram.png" alt="HYPER S3 ROCKET functional block diagram" width="800">
 </p>
 
 ## Contents
@@ -76,7 +76,7 @@ This is a development board and is not certified to any industry standard.
 Every version has castellated edges for soldering onto your own board. Pin headers, batteries and microSD cards are not included.
 
 <p align="center">
-  <img src="my-crowd-supply-project/getting-started/images/HYPER%20S3%20ROCKET%20Version%20Guide.png" alt="HYPER S3 ROCKET version guide" width="800">
+  <img src="my-crowd-supply-project/getting-started/diagrams/HYPER%20S3%20ROCKET%20Version%20Guide.png" alt="HYPER S3 ROCKET version guide" width="800">
 </p>
 
 ## Power and protection
@@ -88,7 +88,7 @@ Every version has castellated edges for soldering onto your own board. Pin heade
 - **Battery supplement:** when the input can't supply the load, the battery adds to it. The JST connector is rated 2 A; the MODULE's `B+` pad handles up to 3 A.
 - **3.3 V rail:** TPS631000 buck-boost, under 20 mV ripple, 2 A in buck mode and 1.5 A in boost mode.
 
-### <img src="my-crowd-supply-project/getting-started/images/Hyper_S3_Rocket_Triple_Safety_Vault_Emblem.png" alt="" height="40" align="center"> Triple Safety Vault
+### <img src="my-crowd-supply-project/getting-started/diagrams/Triple_Safety_Vault/Hyper_S3_Rocket_Triple_Safety_Vault_Emblem.png" alt="" height="40" align="center"> Triple Safety Vault
 
 The Triple Safety Vault is double hardware safety plus active monitoring:
 
@@ -97,7 +97,7 @@ The Triple Safety Vault is double hardware safety plus active monitoring:
 3. **Active monitoring:** firmware reads the battery and can lock it out with GPIO 21 low.
 
 <p align="center">
-  <img src="my-crowd-supply-project/getting-started/images/Hyper_S3_Rocket_Triple_Safety_Vault.png" alt="HYPER S3 ROCKET Triple Safety Vault: double hardware safety plus active monitoring" width="800">
+  <img src="my-crowd-supply-project/getting-started/diagrams/Triple_Safety_Vault/Hyper_S3_Rocket_Triple_Safety_Vault.png" alt="HYPER S3 ROCKET Triple Safety Vault: double hardware safety plus active monitoring" width="800">
 </p>
 
 - **Storage mode and firmware lockout:** GPIO 21 high connects the battery, low disconnects it. While disconnected it neither drains nor charges. After a lockout, set GPIO 21 high again once the fault clears.
@@ -110,7 +110,7 @@ Always use a battery in a hard case to protect it from punctures.
 ## Pinout
 
 <p align="center">
-  <img src="my-crowd-supply-project/getting-started/images/Hyper_S3_Rocket_Functional_Pinout_Diagram.png" alt="HYPER S3 ROCKET functional pinout" width="800">
+  <img src="my-crowd-supply-project/getting-started/diagrams/Pinout/Hyper_S3_Rocket_Functional_Pinout_Diagram.png" alt="HYPER S3 ROCKET functional pinout" width="800">
 </p>
 
 ### Edge pins
@@ -133,7 +133,7 @@ Always use a battery in a hard case to protect it from punctures.
 GPIO 1–14 are on the RTC domain: up to 12 touch and 12 ADC channels, deep-sleep wake and ULP access. All 16 edge GPIOs support PWM from the main cores.
 
 <p align="center">
-  <img src="my-crowd-supply-project/getting-started/images/Hyper_S3_Rocket_Pinout_GPIO-Allocation.png" alt="HYPER S3 ROCKET GPIO allocation" width="800">
+  <img src="my-crowd-supply-project/getting-started/diagrams/Pinout/Hyper_S3_Rocket_Pinout_GPIO-Allocation.png" alt="HYPER S3 ROCKET GPIO allocation" width="800">
 </p>
 
 ### Onboard signals

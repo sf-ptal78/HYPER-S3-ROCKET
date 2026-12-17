@@ -362,7 +362,7 @@
 <circle cx="434" cy="1132" r="12.5" fill="#fff" stroke="#1a1a1a" stroke-width="1.6"/><text x="434" y="1136.5" font-size="12.5" font-weight="700" text-anchor="middle" fill="#1a1a1a">13</text>
 <text x="456" y="1137.5" font-size="16" fill="#222">PCB antenna</text>
 <circle cx="434" cy="1162" r="12.5" fill="#fff" stroke="#1a1a1a" stroke-width="1.6"/><text x="434" y="1166.5" font-size="12.5" font-weight="700" text-anchor="middle" fill="#1a1a1a">14</text>
-<text x="456" y="1167.5" font-size="16" fill="#222">PMOS (x2), battery load switch</text>
+<text x="456" y="1167.5" font-size="16" fill="#222">PMOS (x2), battery disconnect</text>
 <circle cx="434" cy="1192" r="12.5" fill="#fff" stroke="#1a1a1a" stroke-width="1.6"/><text x="434" y="1196.5" font-size="12.5" font-weight="700" text-anchor="middle" fill="#1a1a1a">15</text>
 <text x="456" y="1197.5" font-size="16" fill="#222">TLV803E voltage supervisor</text>
 <circle cx="434" cy="1222" r="12.5" fill="#fff" stroke="#1a1a1a" stroke-width="1.6"/><text x="434" y="1226.5" font-size="12.5" font-weight="700" text-anchor="middle" fill="#1a1a1a">16</text>

@@ -1,8 +1,10 @@
-**Hyper S3 Rocket** is a small ESP32-S3 board that looks after its own battery. Add the optional motion sensors and microSD storage, and it logs rockets and rides, or can transmit the movement of anything else, such as VR trackers. It accommodates up to 2 A of current, provides a Triple Safety Vault (double hardware safety plus active monitoring), includes a real-time clock, and comes with optional ±80 g 10-DoF motion sensing and optional MicroSD storage, all in a 20 x 33.5 mm package.
+**Hyper S3 Rocket** is a small ESP32-S3 board that looks after its own battery. Add the optional motion sensors and microSD storage, and it logs rockets and rides, or can transmit the movement of anything else, such as VR trackers. It accommodates up to 2 A of current, provides a Triple Safety Vault™ (double hardware safety plus active monitoring), includes a real-time clock, and comes with optional ±80 g 10-DoF motion sensing and optional MicroSD storage, all in a 20 x 33.5 mm package.
 
 Plug in USB Type-C or connect a solar panel, add the battery you choose, and the board gives your project a steady 3.3 V. The battery covers the rest when solar can't keep up. The ESP32-S3 runs your code, with Wi-Fi and Bluetooth LE to send results wherever you need them. On the LOGGER, onboard sensors record how the board moves.
 
 ## Designed to Protect Your Battery
+
+<img src="getting-started/images/Hyper_S3_Rocket_Triple_Safety_Vault_Emblem.png" alt="Triple Safety Vault emblem" width="120">
 
 Mistakes happen: your code can crash, or a power lead can go in backwards. The charger IC and a load switch lockout guard the cell on charge and discharge, and your firmware can lock it out too. Every power input has reverse-polarity protection. The board disconnects the battery if its voltage goes too low or too high or the temperature sensor reads too hot, and it limits the current if the output is shorted or overloaded. Note: always use a hard case to help protect your battery from punctures.
 

@@ -77,7 +77,7 @@ This page describes the hardware. The schematics, PCB layout and bill of materia
 - Short-circuit protected: about 3 A peak current limit, thermal shutdown, output overvoltage (about 5.75 V) and input undervoltage lockout.
 - The six-layer board keeps the regulator's switching noise to a small area.
 
-## Battery protection: the Triple Safety Vault
+## <img src="getting-started/images/Hyper_S3_Rocket_Triple_Safety_Vault_Emblem.png" alt="" height="44" align="center"> Battery protection: the Triple Safety Vault™
 
 The Triple Safety Vault is double hardware safety plus active monitoring. The charger IC and the load switch lockout protect the battery without firmware, and firmware can also lock it out with GPIO 21 (see [Battery monitoring](#battery-monitoring)).
 

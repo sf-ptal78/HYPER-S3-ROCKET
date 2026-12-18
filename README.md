@@ -103,7 +103,8 @@ The Triple Safety Vault is double hardware safety plus active monitoring:
 - **Storage mode and firmware lockout:** GPIO 21 high connects the battery, low disconnects it. While disconnected it neither drains nor charges. After a lockout, set GPIO 21 high again once the fault clears.
 - **Reverse polarity:** Schottky diodes on `VIN` and USB, and a MOSFET stage on the battery input.
 - **ESD protection:** on USB (`VUSB`, `D+`, `D−`), `VIN`, `VOUT` and the battery input. The GPIOs rely on the ESP32-S3's built-in protection.
-- **Battery input:** up to 6 V on the JST connector and `B+` pad. Single-cell batteries only.
+- **Battery input:** up to 4.6 V (6 V tolerant) on the JST connector and `B+` pad. Single-cell batteries only.
+- **Dual Thermal Safety:** Dual NTC thermistors for independent thermal monitoring covers both charge and discharge and cuts the rail on over-temperature. (Note: 10k NTC is monitored during charge only).
 
 Always use a battery in a hard case to protect it from punctures.
 
